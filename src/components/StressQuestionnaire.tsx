@@ -18,20 +18,6 @@ interface StressQuestionnaireProps {
 
 const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete }) => {
   const [responses, setResponses] = useState<Record<string, number>>({});
-  const [currentSection, setCurrentSection] = useState(0);
-
-  const sections = [
-    { title: "Living Environment", questions: questionsData.questions.slice(0, 4), icon: <Heart className="w-5 h-5" /> },
-    { title: "Academic Environment", questions: questionsData.questions.slice(4, 9), icon: <Brain className="w-5 h-5" /> },
-    { title: "Family Relations", questions: questionsData.questions.slice(9, 13), icon: <Heart className="w-5 h-5" /> },
-    { title: "Health Concerns", questions: questionsData.questions.slice(13, 17), icon: <AlertCircle className="w-5 h-5" /> },
-    { title: "Academic Performance", questions: questionsData.questions.slice(17, 21), icon: <Brain className="w-5 h-5" /> },
-    { title: "Legal Issues", questions: questionsData.questions.slice(21, 23), icon: <AlertCircle className="w-5 h-5" /> },
-    { title: "Social Comparison", questions: questionsData.questions.slice(23, 27), icon: <Heart className="w-5 h-5" /> },
-    { title: "Personal Safety", questions: questionsData.questions.slice(27, 28), icon: <AlertCircle className="w-5 h-5" /> },
-    { title: "Loss & Separation", questions: questionsData.questions.slice(28, 30), icon: <Heart className="w-5 h-5" /> },
-    { title: "Recognition & Achievement", questions: questionsData.questions.slice(30, 32), icon: <Brain className="w-5 h-5" /> }
-  ];
 
   const totalQuestions = questionsData.questions.length;
   const answeredQuestions = Object.keys(responses).length;
@@ -60,6 +46,13 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
     return 'bg-stress-high text-stress-high-foreground';
   };
 
+  const getQuestionStyle = (questionId: string) => {
+    if (questionId.includes('_ENTRY')) {
+      return 'bg-accent/20 border-l-4 border-l-accent pl-6 py-4 rounded-lg mb-6';
+    }
+    return 'mb-6';
+  };
+
   const allQuestionsAnswered = answeredQuestions === totalQuestions;
 
   return (
@@ -84,84 +77,58 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
           <Progress value={progress} className="h-2" />
         </Card>
 
-        {/* Section Navigation */}
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-2 mb-8">
-          {sections.map((section, index) => (
-            <Button
-              key={index}
-              variant={currentSection === index ? "default" : "outline"}
-              size="sm"
-              onClick={() => setCurrentSection(index)}
-              className="flex items-center gap-2 text-xs"
-            >
-              {section.icon}
-              {section.title}
-            </Button>
-          ))}
-        </div>
-
-        {/* Current Section Questions */}
+        {/* All Questions */}
         <Card className="stress-card p-6 mb-8">
-          <div className="flex items-center gap-3 mb-6">
-            {sections[currentSection].icon}
-            <h2 className="text-xl font-semibold text-primary">
-              {sections[currentSection].title}
-            </h2>
-          </div>
-
           <div className="space-y-6">
-            {sections[currentSection].questions.map((question) => (
-              <div key={question.id} className="space-y-3">
-                <h3 className="font-medium text-foreground leading-relaxed">
-                  {question.question}
-                </h3>
-                
-                <div className="grid grid-cols-4 md:grid-cols-8 gap-2">
-                  {questionsData.scaleOptions.map((option) => (
-                    <button
-                      key={option.value}
-                      onClick={() => handleResponseChange(question.id, option.value)}
-                      className={`stress-scale-option p-3 rounded-lg border-2 text-center transition-all hover:scale-105 ${
-                        responses[question.id] === option.value
-                          ? `${getScaleColor(option.value)} border-current shadow-md`
-                          : 'bg-card border-border hover:border-accent'
-                      }`}
-                    >
-                      <div className="font-bold text-lg">{option.value}</div>
-                      <div className="text-xs mt-1 opacity-75">{option.label}</div>
-                    </button>
-                  ))}
+            {questionsData.questions.map((question, index) => (
+              <div key={question.id} className={getQuestionStyle(question.id)}>
+                <div className="space-y-3">
+                  <div className="flex items-start gap-3">
+                    <span className="text-sm font-medium text-muted-foreground min-w-[3rem]">
+                      {index + 1}.
+                    </span>
+                    <h3 className={`font-medium leading-relaxed ${
+                      question.id.includes('_ENTRY') 
+                        ? 'text-accent-foreground text-lg font-semibold' 
+                        : 'text-foreground'
+                    }`}>
+                      {question.question}
+                    </h3>
+                  </div>
+                  
+                  <div className="ml-12">
+                    <div className="grid grid-cols-4 md:grid-cols-8 gap-2">
+                      {questionsData.scaleOptions.map((option) => (
+                        <button
+                          key={option.value}
+                          onClick={() => handleResponseChange(question.id, option.value)}
+                          className={`stress-scale-option p-3 rounded-lg border-2 text-center transition-all hover:scale-105 ${
+                            responses[question.id] === option.value
+                              ? `${getScaleColor(option.value)} border-current shadow-md`
+                              : 'bg-card border-border hover:border-accent'
+                          }`}
+                        >
+                          <div className="font-bold text-lg">{option.value}</div>
+                          <div className="text-xs mt-1 opacity-75">{option.label}</div>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </div>
             ))}
           </div>
         </Card>
 
-        {/* Navigation */}
-        <div className="flex justify-between items-center">
+        {/* Submit Button */}
+        <div className="flex justify-center">
           <Button
-            variant="outline"
-            onClick={() => setCurrentSection(Math.max(0, currentSection - 1))}
-            disabled={currentSection === 0}
+            onClick={handleSubmit}
+            disabled={!allQuestionsAnswered}
+            className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 text-lg"
           >
-            Previous Section
+            {allQuestionsAnswered ? 'Complete Assessment' : `Answer ${totalQuestions - answeredQuestions} more questions`}
           </Button>
-
-          {currentSection < sections.length - 1 ? (
-            <Button
-              onClick={() => setCurrentSection(currentSection + 1)}
-            >
-              Next Section
-            </Button>
-          ) : (
-            <Button
-              onClick={handleSubmit}
-              disabled={!allQuestionsAnswered}
-              className="bg-primary hover:bg-primary/90 text-primary-foreground px-8"
-            >
-              {allQuestionsAnswered ? 'Complete Assessment' : `Answer ${totalQuestions - answeredQuestions} more questions`}
-            </Button>
-          )}
         </div>
       </div>
     </div>
