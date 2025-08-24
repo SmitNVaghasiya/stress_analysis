@@ -52,6 +52,18 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				'stress-low': {
+					DEFAULT: 'hsl(var(--stress-low))',
+					foreground: 'hsl(var(--stress-low-foreground))'
+				},
+				'stress-medium': {
+					DEFAULT: 'hsl(var(--stress-medium))',
+					foreground: 'hsl(var(--stress-medium-foreground))'
+				},
+				'stress-high': {
+					DEFAULT: 'hsl(var(--stress-high))',
+					foreground: 'hsl(var(--stress-high-foreground))'
+				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',

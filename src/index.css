@@ -2,41 +2,67 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Stress Analysis Website Design System - Calm, muted cream & earth tones */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Core cream/beige palette */
+    --background: 45 20% 98%;
+    --foreground: 30 8% 20%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 42 15% 96%;
+    --card-foreground: 30 8% 25%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 42 15% 96%;
+    --popover-foreground: 30 8% 25%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Warm earth primary */
+    --primary: 25 35% 45%;
+    --primary-foreground: 45 20% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Soft secondary */
+    --secondary: 35 15% 92%;
+    --secondary-foreground: 30 12% 35%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted cream tones */
+    --muted: 40 20% 94%;
+    --muted-foreground: 30 10% 55%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Gentle accent */
+    --accent: 35 25% 88%;
+    --accent-foreground: 30 15% 30%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Calm stress indicators */
+    --stress-low: 120 25% 70%;
+    --stress-low-foreground: 120 30% 25%;
+    
+    --stress-medium: 40 40% 65%;
+    --stress-medium-foreground: 40 50% 25%;
+    
+    --stress-high: 15 45% 60%;
+    --stress-high-foreground: 15 50% 25%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Soft destructive */
+    --destructive: 10 40% 55%;
+    --destructive-foreground: 45 20% 98%;
 
-    --radius: 0.5rem;
+    /* Subtle borders */
+    --border: 35 20% 88%;
+    --input: 35 20% 90%;
+    --ring: 25 35% 45%;
+
+    --radius: 0.75rem;
+
+    /* Custom gradients */
+    --gradient-calm: linear-gradient(135deg, hsl(45 20% 98%), hsl(42 15% 96%));
+    --gradient-warm: linear-gradient(135deg, hsl(35 25% 88%), hsl(25 35% 45%));
+    
+    /* Elegant shadows */
+    --shadow-soft: 0 4px 12px -2px hsl(30 8% 20% / 0.08);
+    --shadow-medium: 0 8px 24px -4px hsl(30 8% 20% / 0.12);
+    
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --sidebar-background: 0 0% 98%;
 
@@ -101,5 +127,46 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    background: var(--gradient-calm);
+    min-height: 100vh;
+  }
+
+  .stress-analysis-container {
+    background: var(--gradient-calm);
+    min-height: 100vh;
+  }
+
+  .stress-card {
+    background: hsl(var(--card));
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition-smooth);
+  }
+
+  .stress-card:hover {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .stress-scale-option {
+    transition: var(--transition-smooth);
+  }
+
+  .stress-scale-option:hover {
+    background: hsl(var(--accent));
+    transform: translateY(-1px);
+  }
+
+  .stress-result-low {
+    background: linear-gradient(135deg, hsl(var(--stress-low) / 0.1), hsl(var(--stress-low) / 0.05));
+    border: 1px solid hsl(var(--stress-low) / 0.3);
+  }
+
+  .stress-result-medium {
+    background: linear-gradient(135deg, hsl(var(--stress-medium) / 0.1), hsl(var(--stress-medium) / 0.05));
+    border: 1px solid hsl(var(--stress-medium) / 0.3);
+  }
+
+  .stress-result-high {
+    background: linear-gradient(135deg, hsl(var(--stress-high) / 0.1), hsl(var(--stress-high) / 0.05));
+    border: 1px solid hsl(var(--stress-high) / 0.3);
   }
 }
