@@ -1,0 +1,22 @@
+{
+  "name": "stress-analysis-load-test",
+  "version": "1.0.0",
+  "description": "Load testing for stress analysis application",
+  "main": "load-test.js",
+  "scripts": {
+    "test": "node load-test.js",
+    "test:light": "TOTAL_REQUESTS=50 CONCURRENT_REQUESTS=5 node load-test.js",
+    "test:medium": "TOTAL_REQUESTS=200 CONCURRENT_REQUESTS=10 node load-test.js",
+    "test:heavy": "TOTAL_REQUESTS=500 CONCURRENT_REQUESTS=20 node load-test.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "keywords": [
+    "load-testing",
+    "stress-analysis",
+    "performance"
+  ],
+  "author": "Stress Analysis Team",
+  "license": "MIT"
+}

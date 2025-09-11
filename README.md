@@ -1,73 +1,274 @@
-# Welcome to your Lovable project
+# 🧠 Stress Analysis AI System
 
-## Project info
+A full-stack AI-powered stress analysis application that combines Machine Learning and Large Language Models to provide personalized stress assessment and counseling recommendations.
 
-**URL**: https://lovable.dev/projects/3d26fd48-f2b2-4497-8567-758acacc83fd
+## 🏗️ System Architecture
 
-## How can I edit this code?
+```
+Frontend (React + TypeScript) ←→ Backend (FastAPI + Python) ←→ ML Model + LLM (Groq)
+     ↓                              ↓                              ↓
+  User Interface              REST API + Database           AI Analysis Engine
+```
 
-There are several ways of editing your application.
+## ✨ Features
 
-**Use Lovable**
+- **📝 87-Question Stress Assessment**: Comprehensive questionnaire covering various life stressors
+- **🤖 ML-Powered Analysis**: Machine learning model for stress level prediction
+- **🧠 LLM Integration**: Groq API integration for intelligent counseling recommendations
+- **💾 Data Persistence**: MongoDB Atlas database for storing sessions and results
+- **📊 Export Functionality**: Download results in CSV or PDF format
+- **🎨 Modern UI**: Beautiful, responsive interface with muted color scheme
+- **🔒 Session Management**: Secure session handling with unique IDs
+- **🔄 Auto-Save Progress**: Questionnaire progress saved in browser localStorage
+- **⚡ Optimized Performance**: Connection pooling and database indexing
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/3d26fd48-f2b2-4497-8567-758acacc83fd) and start prompting.
+## 🚀 Quick Start
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- **Frontend**: Node.js 16+ and npm
+- **Backend**: Python 3.8+ and pip
+- **API Key**: Groq API key for LLM functionality
+- **Database**: MongoDB Atlas account (connection string in .env)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 1. Frontend Setup
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+cd frontend
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Frontend will run on `http://localhost:8080`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### 2. Backend Setup
 
-**Use GitHub Codespaces**
+```bash
+cd backend
+pip install -r requirements.txt
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Create environment file:
+```bash
+cp env.example .env
+# Edit .env and add your:
+# - GROQ_API_KEY
+# - MONGODB_URL
+# - MONGODB_DATABASE
+# - MONGODB_COLLECTION
+```
 
-## What technologies are used for this project?
+Start the backend:
+```bash
+python main.py
+```
 
-This project is built with:
+Backend will run on `http://localhost:8000`
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 🔧 Configuration
 
-## How can I deploy this project?
+### Environment Variables (.env)
 
-Simply open [Lovable](https://lovable.dev/projects/3d26fd48-f2b2-4497-8567-758acacc83fd) and click on Share -> Publish.
+```bash
+# Required
+GROQ_API_KEY=your_groq_api_key_here
+MONGODB_URL=your_mongodb_atlas_connection_string
+MONGODB_DATABASE=your_database_name
+MONGODB_COLLECTION=your_collection_name
 
-## Can I connect a custom domain to my Lovable project?
+# Optional (defaults shown)
+HOST=0.0.0.0
+PORT=8000
+EXPORT_DIR=exports
+MAX_EXPORT_AGE_HOURS=24
+```
 
-Yes, you can!
+### CORS Settings
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Backend is configured to accept requests from:
+- `http://localhost:3000` (React dev server)
+- `http://localhost:5173` (Vite dev server)  
+- `http://localhost:8080` (Your frontend port)
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## 📡 API Endpoints
+
+### Core Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `POST` | `/api/submit-questionnaire` | Submit questionnaire responses |
+| `GET` | `/api/results/{session_id}` | Get analysis results |
+| `POST` | `/api/export/{format}` | Export results (CSV/PDF) |
+| `GET` | `/health` | Health check |
+
+### Utility Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/` | API status |
+
+## 🔄 Data Flow
+
+1. **User submits questionnaire** → Frontend sends 87 responses to backend
+2. **Backend processes** → ML model predicts stress level + LLM provides counseling advice
+3. **Results stored** → Session, responses, and analysis saved to MongoDB
+4. **Frontend displays** → Results shown with stress level, counseling type, urgency, and advice
+5. **Export available** → Users can download CSV or PDF reports
+
+## 🗄️ Database Schema
+
+### Collection Structure
+
+- **session_id**: Unique identifier for each assessment
+- **timestamp**: When the assessment was submitted
+- **responses**: Array of 87 question responses
+- **analysis**: Processed results including stress score and counseling advice
+
+### Performance Optimizations
+
+- **Indexes**: Created on session_id and timestamp for faster queries
+- **Connection Pooling**: MongoDB connection pooling for better concurrent handling
+
+## 🤖 AI Components
+
+### ML Service
+- **Type**: Rule-based classification (prototype)
+- **Input**: 66 numerical stress responses (0-7 scale) + 21 demographic responses
+- **Output**: Stress level (Low/Medium/High) + confidence score
+- **Features**: Total score, average score, high-stress response count
+
+### LLM Service (Groq)
+- **Model**: llama3-8b-8192 (fast, cost-effective)
+- **Tasks**:
+  - Stress level validation/adjustment
+  - Counseling type determination
+  - Urgency assessment
+  - Personalized advice generation
+- **Fallback**: Rule-based analysis if API unavailable
+
+## 📱 Frontend Components
+
+### Pages
+- **Index**: Main application flow (questionnaire → loading → results)
+- **NotFound**: 404 error page
+
+### Components
+- **StressQuestionnaire**: 87-question form with demographic and stress scale options
+- **StressResults**: Analysis results display with export options
+
+### Features
+- **Real-time API integration** with backend
+- **Connection status checking** (shows error if backend unavailable)
+- **Proper error handling** with user-friendly messages
+- **Loading states** for better UX
+- **Export functionality** using backend services
+- **Auto-save progress** using localStorage
+- **Persistent data** - resumes where you left off after refresh
+
+## 🎨 UI/UX Features
+
+- **Muted color scheme**: Professional, calming interface
+- **Responsive design**: Works on all device sizes
+- **Visual feedback**: Clear indicators for stress levels, counseling types, and urgency
+- **Accessibility**: Proper contrast and readable fonts
+- **Modern components**: Built with Shadcn UI and Tailwind CSS
+
+## 🔍 Troubleshooting
+
+### Common Issues
+
+1. **Backend Connection Failed**
+   - Ensure backend server is running on port 8000
+   - Check if Python dependencies are installed
+   - Verify .env file configuration
+
+2. **CORS Errors**
+   - Backend includes frontend port 8080 in CORS settings
+   - Ensure both servers are running simultaneously
+
+3. **Export Failures**
+   - Check if `exports/` directory exists and is writable
+   - Verify session ID is valid
+   - Check backend logs for errors
+
+4. **LLM API Errors**
+   - Verify GROQ_API_KEY in .env file
+   - Check API quota and limits
+   - System will fall back to rule-based analysis
+
+### Debug Mode
+
+Enable detailed logging:
+```bash
+cd backend
+export PYTHONPATH=.
+python -m uvicorn main:app --reload --log-level debug
+```
+
+## 🚀 Development
+
+### Project Structure
+
+```
+stress-compass-ai/
+├── frontend/                 # React frontend
+│   ├── src/
+│   │   ├── components/      # UI components
+│   │   ├── pages/          # Page components
+│   │   ├── utils/          # API integration and utilities
+│   │   └── hooks/          # Custom hooks
+│   └── package.json
+├── backend/                  # FastAPI backend
+│   ├── models/             # Database models & schemas
+│   ├── services/           # ML, LLM, export services
+│   ├── database/           # Database connection and operations
+│   ├── main.py             # FastAPI application
+│   └── requirements.txt    # Python dependencies
+└── README.md
+```
+
+### Adding Features
+
+1. **New API endpoints**: Add to `backend/main.py`
+2. **Database changes**: Update `backend/models/schemas.py`
+3. **Frontend components**: Create in `frontend/src/components/`
+4. **API integration**: Extend `frontend/src/utils/api.ts`
+
+## 📈 Performance & Scalability
+
+### Current Capacity
+- **Single Instance**: Handles hundreds to thousands of responses
+- **Optimized Database**: MongoDB indexes and connection pooling
+- **Frontend Caching**: Questions data served from Vercel CDN
+- **Data Persistence**: Auto-save prevents data loss
+
+### Load Testing
+- **Built-in load testing scripts** in `backend/load-test.js`
+- **Scenarios**: Light, medium, and heavy load testing
+- **Monitoring**: Ready for MongoDB Atlas and Render metrics
+
+## 🔮 Future Enhancements
+
+- **Real ML Model**: Replace rule-based with trained model
+- **User Authentication**: Add user accounts and history
+- **Advanced Analytics**: Statistical analysis and trends
+- **Real-time Updates**: WebSocket support
+- **Multi-language**: Internationalization support
+- **Mobile App**: React Native version
+
+## 📄 License
+
+This project is part of the Stress Analysis System prototype.
+
+## 🤝 Support
+
+For issues and questions:
+1. Check the API documentation at `http://localhost:8000/docs`
+2. Review backend console logs
+3. Check frontend browser console
+4. Verify environment configuration
+5. Ensure both servers are running
+
+---
+
+**🎯 Ready to analyze stress levels with AI-powered insights!**

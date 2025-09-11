@@ -1,0 +1,179 @@
+{
+    "stress_question_clusters": {
+      "1": {
+        "cluster_name": "Family Dynamics & Relationships",
+        "entry_question": "Have you experienced significant family-related stress recently?",
+        "description": "Issues related to family relationships, dynamics, and home environment",
+        "questions": [
+          "Relations with some family member got strained",
+          "Family member interfered in personal matters",
+          "Family environment got tense",
+          "Parents favoured siblings",
+          "Parents did not trust me on certain occasions",
+          "Parents scolded or beat",
+          "My family was dishonoured",
+          "My father/mother got involved in an extra marital relationship",
+          "My parents are separated",
+          "I have to accept a step parent at this stage",
+          "Family environment interferes in studies"
+        ]
+      },
+      "2": {
+        "cluster_name": "Financial & Material Concerns",
+        "entry_question": "Have you faced any financial difficulties or material losses recently?",
+        "description": "Financial troubles, property loss, and material concerns",
+        "questions": [
+          "Theft of wealth and property",
+          "Theft or loss of a personally valuable possession",
+          "Major financial trouble arose",
+          "Family income decreased heavily",
+          "I could not buy the expensive bike/car my friend has bought"
+        ]
+      },
+      "3": {
+        "cluster_name": "Social Relationships & Peer Issues",
+        "entry_question": "Have you experienced problems with friends, peers, or social relationships?",
+        "description": "Interpersonal relationships, social acceptance, and peer-related stress",
+        "questions": [
+          "Serious differences arose with a friend or neighbour",
+          "Relations with girl/boyfriend got strained",
+          "People behaved indifferently towards me",
+          "People misunderstood me",
+          "Compared to others, I found myself inferior",
+          "My friend has become more popular than me amongst opposite sex",
+          "Separated from someone near and dear",
+          "Engagement was broken",
+          "Could not marry the person I loved"
+        ]
+      },
+      "4": {
+        "cluster_name": "Academic Performance & Educational Stress",
+        "entry_question": "Have you faced academic challenges or educational difficulties?",
+        "description": "Academic performance, exam stress, and educational environment issues",
+        "questions": [
+          "Passed exam with poor marks",
+          "Failed in examination",
+          "Appeared in exam despite ill health",
+          "Could not appear in exam due to illness or some other reason",
+          "I had to choose subject I was not interested in",
+          "Course was not completed in class",
+          "Could not secure admission in an important class or course",
+          "Exams are held late",
+          "I do not get adequate time for studies"
+        ]
+      },
+      "5": {
+        "cluster_name": "Health & Medical Issues",
+        "entry_question": "Have you or your family members experienced health-related problems?",
+        "description": "Personal and family health concerns, medical issues, and related stress",
+        "questions": [
+          "Family members frequently got ill",
+          "A family member was admitted in the hospital",
+          "A family member developed a mental illness",
+          "A close friend/relative developed a serious disease",
+          "Major deterioration in health of a family member (but was not admitted in the hospital)"
+        ]
+      },
+      "6": {
+        "cluster_name": "Loss & Grief",
+        "entry_question": "Have you experienced the loss of someone close to you?",
+        "description": "Death, missing persons, and significant separations",
+        "questions": [
+          "A close friend died",
+          "A close family member died",
+          "A pet died",
+          "A relative died",
+          "A family member was missing"
+        ]
+      },
+      "7": {
+        "cluster_name": "Authority & Disciplinary Issues",
+        "entry_question": "Have you faced problems with authority figures or disciplinary actions?",
+        "description": "Issues with teachers, wardens, legal troubles, and disciplinary actions",
+        "questions": [
+          "Relations with an authority (hostel warden, teacher, etc) deteriorated",
+          "Teacher scolded",
+          "Disciplinary action was taken against me",
+          "A family member was jailed",
+          "Apprehended for a simple breach of law",
+          "Teacher acted partially"
+        ]
+      },
+      "8": {
+        "cluster_name": "Self-Image & Recognition",
+        "entry_question": "Have you struggled with self-worth or recognition issues?",
+        "description": "Self-esteem, recognition, blame, and personal image concerns",
+        "questions": [
+          "Physical beauty diminished",
+          "Aspirations of my life remained unfulfilled",
+          "I was not honoured for the commendable work I did",
+          "I was blamed for no fault of mine"
+        ]
+      },
+      "9": {
+        "cluster_name": "Living Arrangements & Environment",
+        "entry_question": "Have you experienced changes or problems with your living situation?",
+        "description": "Housing changes, environmental factors affecting daily life",
+        "questions": [
+          "Started living at a friend's/relative's place",
+          "Started living in a hired room",
+          "Major decrease in outings and social activities (meeting people)",
+          "Neighbourhood environment interferes in studies"
+        ]
+      },
+      "10": {
+        "cluster_name": "Educational Infrastructure & Resources",
+        "entry_question": "Have you faced problems with educational facilities or resources?",
+        "description": "University facilities, resources, and infrastructure issues",
+        "questions": [
+          "Indiscipline increased in the university",
+          "I had inconvenience in finding means of conveyance to the university",
+          "Important books are not available in the library",
+          "Adequate facilities are not available in the laboratory",
+          "Lectures are incomprehensible"
+        ]
+      },
+      "11": {
+        "cluster_name": "Personal Trauma & Abuse",
+        "entry_question": "Have you experienced any form of personal trauma or abuse?",
+        "description": "Serious personal trauma and abuse experiences",
+        "questions": [
+          "I have been sexually abused"
+        ],
+        "note": "This cluster requires special handling and immediate professional support resources"
+      }
+    },
+    "response_mapping": {
+      "Did not experience this": 0,
+      "Experienced this, but no stress at all": 1,
+      "Very little stress": 2,
+      "Some what stress": 3,
+      "Average stress": 4,
+      "Much stress": 5,
+      "Too much stress": 6,
+      "Unbearable stress": 7
+    },
+    "stress_levels": {
+      "0": "No Stress",
+      "1": "Low Stress", 
+      "2": "Moderate Stress",
+      "3": "High Stress",
+      "4": "Very High Stress"
+    },
+    "demographic_factors": [
+      "Age",
+      "Area of residence",
+      "Birth Order", 
+      "12th Class Subject Stream",
+      "Type of family",
+      "Parent's marital status",
+      "Mother's education",
+      "Father's education", 
+      "Family Income (Annually)",
+      "Accommodation Type",
+      "Category",
+      "Are you a Morning Bird or Night Owl?",
+      "Your take in parties?",
+      "Beach or mountain?"
+    ]
+  }

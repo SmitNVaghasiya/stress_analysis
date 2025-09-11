@@ -1,0 +1,52 @@
+{
+  "Email Address": [
+    "user1@example.com", "test.user@mail.com", "random@domain.net", "info@company.org", "contact@service.co",
+    "email.me@inbox.com", "hello@world.xyz", "data@analytics.ai", "support@app.io", "client@solution.dev",
+    "sample@test.com", "demo@example.org", "guest@mail.net", "admin@company.com", "feedback@service.co",
+    "user2@example.com", "test.user2@mail.com", "random2@domain.net", "info2@company.org", "contact2@service.co",
+    "email.me2@inbox.com", "hello2@world.xyz", "data2@analytics.ai", "support2@app.io", "client2@solution.dev",
+    "sample2@test.com", "demo2@example.org", "guest2@mail.net", "admin2@company.com", "feedback2@service.co"
+  ],
+  "Age": [
+    18, 22, 25, 30, 35, 21, 16, 17, 15, 20,
+    19, 23, 26, 31, 36, 41, 46, 51, 56, 31,
+    20, 24, 27, 32, 37, 42, 47, 52, 57, 62
+  ],
+  "Last Exam Marks (%)": [
+    75, 82, 68, 91, 55, 70, 88, 62, 95, 79,
+    70, 85, 60, 90, 50, 65, 80, 72, 98, 81,
+    78, 83, 69, 92, 58, 73, 89, 66, 96, 80
+  ],
+  "District": [
+    "Mumbai", "Delhi", "Bengaluru", "Hyderabad", "Ahmedabad", "Chennai", "Kolkata", "Surat", "Pune", "Jaipur",
+    "Lucknow", "Kanpur", "Nagpur", "Indore", "Thane", "Bhopal", "Visakhapatnam", "Pimpri-Chinchwad", "Patna", "Vadodara",
+    "Ghaziabad", "Ludhiana", "Agra", "Nashik", "Faridabad", "Meerut", "Rajkot", "Kalyan-Dombivli", "Vasai-Virar", "Varanasi"
+  ],
+  "State": [
+    "Maharashtra", "Uttar Pradesh", "Tamil Nadu", "Karnataka", "Gujarat", "Rajasthan", "Madhya Pradesh", "Andhra Pradesh", "Telangana", "Bihar",
+    "West Bengal", "Kerala", "Punjab", "Haryana", "Odisha", "Assam", "Chhattisgarh", "Jharkhand", "Uttarakhand", "Himachal Pradesh",
+    "Jammu and Kashmir", "Goa", "Mizoram", "Manipur", "Meghalaya", "Nagaland", "Tripura", "Sikkim", "Arunachal Pradesh", "Chandigarh"
+  ],
+  "Country": ["India"],
+  "Department name": [
+    "Computer Science", "Electrical Engineering", "Mechanical Engineering", "Civil Engineering", "Chemical Engineering",
+    "Physics", "Chemistry", "Mathematics", "Biology", "Environmental Science",
+    "Business Administration", "Economics", "Marketing", "Finance", "Human Resources",
+    "Psychology", "Sociology", "Political Science", "History", "Literature",
+    "Fine Arts", "Music", "Theater", "Graphic Design", "Architecture",
+    "Nursing", "Medicine", "Pharmacy", "Dentistry", "Public Health"
+  ],
+  "What's your vibe on sexual orientation?": [
+    "Heterosexual", "Homosexual", "Bisexual", "Pansexual", "Asexual", "Queer", "Demisexual", "Gray-Asexual", "Androsexual", "Gynosexual",
+    "Skoliosexual", "Polysexual", "Omnisexual", "Questioning", "Fluid", "Unlabeled", "Two-Spirit", "Third Gender", "Genderqueer", "Non-binary",
+    "Agender", "Bigender", "Trigender", "Pangender", "Genderfluid", "Gender Non-Conforming", "Transgender", "Cisgender", "Intersex", "Aromantic"
+  ],
+  "Course you are enrolled in": [
+    "B.Tech Computer Science", "B.Sc Physics", "B.A. English Literature", "B.Com Accounting", "B.Arch Architecture",
+    "M.Tech Software Engineering", "M.Sc Chemistry", "M.A. History", "MBA Finance", "Ph.D. Biology",
+    "B.E. Electrical Engineering", "B.S. Mathematics", "B.A. Psychology", "B.B.A. Marketing", "B.F.A. Painting",
+    "M.E. Civil Engineering", "M.S. Environmental Science", "M.A. Political Science", "MBA Human Resources", "Ph.D. Computer Science",
+    "B.Tech Mechanical Engineering", "B.Sc Chemistry", "B.A. Sociology", "B.Com Economics", "B.Arch Urban Planning",
+    "M.Tech Chemical Engineering", "M.Sc Biology", "M.A. Philosophy", "MBA International Business", "Ph.D. Physics"
+  ]
+}
