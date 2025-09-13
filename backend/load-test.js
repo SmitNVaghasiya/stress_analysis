@@ -4,7 +4,7 @@
 const axios = require('axios');
 
 // Configuration
-const BASE_URL = process.env.BASE_URL || 'http://localhost:8000';
+const BASE_URL = process.env.BASE_URL || 'http://localhost:8020';
 const TOTAL_REQUESTS = process.env.TOTAL_REQUESTS || 100;
 const CONCURRENT_REQUESTS = process.env.CONCURRENT_REQUESTS || 10;
 

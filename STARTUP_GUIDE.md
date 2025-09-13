@@ -8,7 +8,7 @@ cd backend
 pip install -r requirements.txt
 python main.py
 ```
-✅ Backend running on http://localhost:8000
+✅ Backend running on http://localhost:8020
 
 ### Step 2: Start the Frontend
 ```bash
@@ -40,7 +40,7 @@ cp env.example .env
 ## 🔧 What's Happening
 
 - **Frontend** (port 8080): Beautiful questionnaire interface with auto-save
-- **Backend** (port 8000): AI processing engine (ML + LLM) with MongoDB
+- **Backend** (port 8020): AI processing engine (ML + LLM) with MongoDB
 - **Database**: MongoDB Atlas for scalable data storage
 - **AI Analysis**: Combines ML prediction with LLM counseling advice
 - **Performance**: Connection pooling and database indexing for speed
@@ -48,7 +48,7 @@ cp env.example .env
 ## 🚨 Troubleshooting
 
 **Frontend shows "Backend Connection Failed"?**
-- Make sure backend is running on port 8000
+- Make sure backend is running on port 8020
 - Check if you see "Stress Analysis API is running!" in backend console
 - Verify MongoDB connection in .env file
 

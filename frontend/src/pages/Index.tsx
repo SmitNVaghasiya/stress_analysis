@@ -11,12 +11,15 @@ import {
   type AnalysisResult // Changed from StressAnalysis
 } from '@/utils/api';
 import { useToast } from '@/hooks/use-toast';
+import { Link, useParams, useNavigate } from 'react-router-dom';
 
 const Index = () => {
+  const { sessionId: urlSessionId } = useParams<{ sessionId?: string }>();
+  const navigate = useNavigate();
   const [currentStep, setCurrentStep] = useState<'questionnaire' | 'loading' | 'results'>('questionnaire');
   const [responses, setResponses] = useState<QuestionResponse[]>([]);
   const [analysis, setAnalysis] = useState<AnalysisResult | null>(null);
-  const [sessionId, setSessionId] = useState<string | null>(null);
+  const [sessionId, setSessionId] = useState<string | null>(urlSessionId || null);
   const [isBackendConnected, setIsBackendConnected] = useState<boolean | null>(null);
   const { toast } = useToast();
 
@@ -24,6 +27,13 @@ const Index = () => {
   useEffect(() => {
     checkBackendConnection();
   }, []);
+
+  // Fetch existing results if sessionId is in URL
+  useEffect(() => {
+    if (urlSessionId) {
+      fetchExistingResults(urlSessionId);
+    }
+  }, [urlSessionId]);
 
   const checkBackendConnection = async () => {
     try {
@@ -37,6 +47,28 @@ const Index = () => {
         description: "Unable to connect to the stress analysis server. Please check if the backend is running.",
         variant: "destructive",
       });
+    }
+  };
+
+  const fetchExistingResults = async (id: string) => {
+    try {
+      setCurrentStep('loading');
+      const result = await getAnalysisResults(id);
+      setAnalysis(result);
+      // Set responses from the backend result if available
+      if (result.responses) {
+        setResponses(result.responses);
+      }
+      setSessionId(id);
+      setCurrentStep('results');
+    } catch (error) {
+      console.error('Failed to fetch existing results:', error);
+      toast({
+        title: "Error Loading Results",
+        description: "Unable to load your results. Please try again or retake the assessment.",
+        variant: "destructive",
+      });
+      setCurrentStep('questionnaire');
     }
   };
 
@@ -60,6 +92,9 @@ const Index = () => {
       
       setAnalysis(analysisResult); // Use the analysisResult directly
       setCurrentStep('results');
+      
+      // Navigate to results page with session ID
+      navigate(`/results/${analysisResult.session_id}`);
       
       toast({
         title: "Analysis Complete",
@@ -95,6 +130,7 @@ const Index = () => {
     setResponses([]);
     setAnalysis(null);
     setSessionId(null);
+    navigate('/form');
   };
 
   const handleDownloadCSV = async () => {

@@ -52,6 +52,14 @@ def create_indexes():
         # Create compound index for common query patterns
         collection.create_index([("session_id", 1), ("timestamp", -1)], background=True)
         
+        # Create text index for search functionality
+        collection.create_index([("$**", "text")], background=True)
+        
+        # Create indexes for admins collection
+        admins_collection = db["admins"]
+        admins_collection.create_index("email", unique=True, background=True)
+        admins_collection.create_index("permission_level", background=True)
+        
         print("MongoDB indexes created successfully!")
     except Exception as e:
         print(f"Error creating MongoDB indexes: {e}")

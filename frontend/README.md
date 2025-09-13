@@ -72,7 +72,7 @@ The application uses a comprehensive design system with:
 
 - Node.js 18+ 
 - npm or yarn
-- Backend server running on localhost:8000
+- Backend server running on localhost:8020
 
 ### Installation
 

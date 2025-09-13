@@ -87,7 +87,7 @@ After deployment, add this to your frontend environment:
 
 Update `frontend/src/utils/api.ts` to use this:
 ```javascript
-const API_BASE_URL = process.env.API_BASE_URL || 'http://localhost:8000';
+const API_BASE_URL = process.env.API_BASE_URL || 'http://localhost:8020';
 ```
 
 ## 🔧 Post-Deployment Configuration
@@ -116,7 +116,7 @@ In `frontend/src/utils/api.ts`, update the base URL:
 ```javascript
 const API_BASE_URL = process.env.NODE_ENV === 'production' 
   ? 'https://your-render-service.onrender.com' 
-  : 'http://localhost:8000';
+  : 'http://localhost:8020';
 ```
 
 ## 📊 Monitoring & Scaling

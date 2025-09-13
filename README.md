@@ -63,7 +63,7 @@ Start the backend:
 python main.py
 ```
 
-Backend will run on `http://localhost:8000`
+Backend will run on `http://localhost:8020`
 
 ## 🔧 Configuration
 
@@ -78,7 +78,7 @@ MONGODB_COLLECTION=your_collection_name
 
 # Optional (defaults shown)
 HOST=0.0.0.0
-PORT=8000
+PORT=8020
 EXPORT_DIR=exports
 MAX_EXPORT_AGE_HOURS=24
 ```
@@ -178,7 +178,7 @@ Backend is configured to accept requests from:
 ### Common Issues
 
 1. **Backend Connection Failed**
-   - Ensure backend server is running on port 8000
+   - Ensure backend server is running on port 8020
    - Check if Python dependencies are installed
    - Verify .env file configuration
 
@@ -263,7 +263,7 @@ This project is part of the Stress Analysis System prototype.
 ## 🤝 Support
 
 For issues and questions:
-1. Check the API documentation at `http://localhost:8000/docs`
+1. Check the API documentation at `http://localhost:8020/docs`
 2. Review backend console logs
 3. Check frontend browser console
 4. Verify environment configuration

@@ -8,3 +8,5 @@ requests
 pymongo
 aiofiles
 reportlab
+PyJWT
+bcrypt

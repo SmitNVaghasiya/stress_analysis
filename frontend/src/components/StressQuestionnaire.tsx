@@ -10,6 +10,7 @@ import { Input } from '@/components/ui/input';
 import { useForm, Controller } from 'react-hook-form';
 import * as z from 'zod';
 import { fillAllQuestionsWithRandomData } from '@/utils/randomDataGenerator';
+import PublicNavbar from '@/components/PublicNavbar';
 
 interface QuestionResponse {
   questionId: string;
@@ -288,7 +289,9 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
 );
 
   return (
-    <div className="stress-analysis-container min-h-screen py-8 px-4">
+    <>
+      <PublicNavbar />
+      <div className="stress-analysis-container min-h-screen py-8 px-4">
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-8">
@@ -477,6 +480,7 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
         </div>
       </div>
     </div>
+  </>
   );
 };
 

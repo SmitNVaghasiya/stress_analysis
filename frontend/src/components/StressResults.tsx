@@ -8,8 +8,10 @@ import {
   FileText,
   FileSpreadsheet,
   Brain,
-  Activity
+  Activity,
+  RotateCcw
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 interface QuestionResponse {
   questionId: string;
@@ -45,8 +47,11 @@ const StressResults: React.FC<StressResultsProps> = ({
   onDownloadCSV
 }) => {
   
+  // Use responses from props if available, otherwise use responses from analysis
+  const allResponses = responses.length > 0 ? responses : (analysis.responses || []);
+  
   // Filter responses to get only demographic questions (those that start with 'D')
-  const demographicResponses = responses.filter(response => 
+  const demographicResponses = allResponses.filter(response => 
     response.questionId.startsWith('D') && 
     response.answer !== undefined && 
     response.answer !== null && 
@@ -54,14 +59,13 @@ const StressResults: React.FC<StressResultsProps> = ({
   );
 
   // Filter responses to get only stress questions (those that start with 'S')
-  const stressResponses = responses.filter(response => 
+  const stressResponses = allResponses.filter(response => 
     response.questionId.startsWith('S') && 
     response.answer !== undefined && 
     response.answer !== null && 
     response.answer !== ''
   );
   
-
   
 
   return (
@@ -151,7 +155,8 @@ const StressResults: React.FC<StressResultsProps> = ({
 
         {/* Actions */}
         <div className="flex flex-wrap gap-4 justify-center">
-          <Button onClick={onStartOver} variant="outline" size="lg">
+          <Button onClick={onStartOver} variant="outline" size="lg" className="flex items-center gap-2">
+            <RotateCcw className="w-4 h-4" />
             Take Assessment Again
           </Button>
           
@@ -164,6 +169,13 @@ const StressResults: React.FC<StressResultsProps> = ({
             <FileText className="w-4 h-4" />
             Download PDF Report
           </Button>
+        </div>
+        
+        {/* Navigation back to QR page */}
+        <div className="text-center mt-8">
+          <Link to="/" className="text-blue-600 hover:underline">
+            Back to QR Code Page
+          </Link>
         </div>
       </div>
     </div>

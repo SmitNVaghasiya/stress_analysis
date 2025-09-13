@@ -1,0 +1,173 @@
+2025-09-12 12:55:17,544 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-12 12:55:17,847 - stress_analysis - ERROR - Login failed: module 'jwt' has no attribute 'encode'
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\routes\admin.py", line 59, in admin_login
+    access_token = create_access_token(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\utils\auth.py", line 25, in create_access_token
+    encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
+                  ^^^^^^^^^^
+AttributeError: module 'jwt' has no attribute 'encode'
+2025-09-12 12:59:03,866 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-12 12:59:04,623 - stress_analysis - ERROR - Login failed: module 'jwt' has no attribute 'encode'
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\routes\admin.py", line 61, in admin_login
+    access_token = create_access_token(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\utils\auth.py", line 25, in create_access_token
+    encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
+                  ^^^^^^^^^^
+AttributeError: module 'jwt' has no attribute 'encode'
+2025-09-12 13:19:20,305 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-12 13:19:20,555 - stress_analysis - ERROR - Login failed: module 'jwt' has no attribute 'encode'
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\routes\admin.py", line 61, in admin_login
+    access_token = create_access_token(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\utils\auth.py", line 25, in create_access_token
+    encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
+                  ^^^^^^^^^^
+AttributeError: module 'jwt' has no attribute 'encode'
+2025-09-12 14:07:44,905 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-12 14:07:45,321 - stress_analysis - ERROR - Login failed: module 'jwt' has no attribute 'encode'
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\routes\admin.py", line 61, in admin_login
+    access_token = create_access_token(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\utils\auth.py", line 25, in create_access_token
+    encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
+                  ^^^^^^^^^^
+AttributeError: module 'jwt' has no attribute 'encode'
+2025-09-12 22:58:21,513 - stress_analysis - INFO - Processing questionnaire submission for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 22:58:21,540 - stress_analysis - INFO - Stress analysis completed for session 5ad1aed8-a526-488c-9dbf-a51a63390aae, total score: 239
+2025-09-12 22:58:21,580 - stress_analysis - INFO - Results saved to database for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 22:58:21,625 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 22:58:21,655 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 22:58:32,501 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 22:58:32,529 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 22:59:36,457 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 22:59:36,489 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:00:52,497 - stress_analysis - INFO - Processing questionnaire submission for session 250f89cc-36ca-40f6-9ac6-218b8cd8180b
+2025-09-12 23:00:52,520 - stress_analysis - INFO - Stress analysis completed for session 250f89cc-36ca-40f6-9ac6-218b8cd8180b, total score: 226
+2025-09-12 23:00:52,561 - stress_analysis - INFO - Results saved to database for session 250f89cc-36ca-40f6-9ac6-218b8cd8180b
+2025-09-12 23:00:52,599 - stress_analysis - INFO - Retrieving analysis results for session 250f89cc-36ca-40f6-9ac6-218b8cd8180b
+2025-09-12 23:00:52,637 - stress_analysis - INFO - Successfully retrieved results for session 250f89cc-36ca-40f6-9ac6-218b8cd8180b
+2025-09-12 23:02:18,860 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-12 23:02:19,311 - stress_analysis - ERROR - Login failed: module 'jwt' has no attribute 'encode'
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\routes\admin.py", line 61, in admin_login
+    access_token = create_access_token(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\utils\auth.py", line 25, in create_access_token
+    encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
+                  ^^^^^^^^^^
+AttributeError: module 'jwt' has no attribute 'encode'
+2025-09-12 23:03:13,607 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:03:13,956 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:03:19,286 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:03:19,316 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:04:38,256 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:04:38,280 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:04:43,599 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:04:43,634 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:11:52,013 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-12 23:11:52,331 - stress_analysis - ERROR - Login failed: module 'jwt' has no attribute 'encode'
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\routes\admin.py", line 71, in admin_login
+    access_token = create_access_token(
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\utils\auth.py", line 36, in create_access_token
+    encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
+                  ^^^^^^^^^^
+AttributeError: module 'jwt' has no attribute 'encode'
+2025-09-12 23:40:02,158 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:02,490 - stress_analysis - INFO - Admin login successful for email: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:02,528 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:02,882 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:02,888 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-12 23:40:03,099 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:20,254 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:20,391 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:20,394 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-12 23:40:20,612 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:23,302 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:23,336 - stress_analysis - INFO - Successfully listed 1 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:51,290 - stress_analysis - INFO - Creating 1 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:51,577 - stress_analysis - INFO - Successfully created 1 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:51,582 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:40:51,608 - stress_analysis - INFO - Successfully listed 2 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:02,598 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:02,621 - stress_analysis - INFO - Successfully listed 2 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:23,301 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:23,322 - stress_analysis - INFO - Successfully listed 2 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:40,197 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:40,217 - stress_analysis - INFO - Successfully listed 2 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:46,298 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:47:46,320 - stress_analysis - INFO - Successfully listed 2 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:02,602 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:02,643 - stress_analysis - INFO - Successfully listed 2 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:02,643 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:48:02,687 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:48:33,327 - stress_analysis - INFO - Creating 1 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:33,348 - stress_analysis - INFO - Skipping existing admin: smit12@gmail.com
+2025-09-12 23:48:33,349 - stress_analysis - INFO - Successfully created 0 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:33,354 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:33,374 - stress_analysis - INFO - Successfully listed 2 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:40,480 - stress_analysis - INFO - Creating 1 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:40,755 - stress_analysis - INFO - Successfully created 1 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:40,762 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:48:40,782 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:56:39,605 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:56:39,626 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:57:52,590 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:57:52,610 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:57:52,612 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:57:52,634 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:57:58,296 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:57:58,318 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:57:58,322 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:57:58,341 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:58:11,288 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:11,307 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:19,277 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:19,296 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:30,587 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:30,607 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:40,293 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:40,313 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:56,596 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:58:56,610 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:59:03,283 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:59:03,303 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-12 23:59:03,311 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-12 23:59:03,330 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-13 00:20:00,365 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:00,388 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:02,185 - stress_analysis - INFO - Resetting passwords for 1 admins by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:02,477 - stress_analysis - INFO - Successfully reset passwords for 1 admins by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:43,049 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:43,077 - stress_analysis - INFO - Successfully listed 3 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:50,110 - stress_analysis - INFO - Creating 1 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:50,398 - stress_analysis - INFO - Successfully created 1 new admins by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:50,404 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:20:50,433 - stress_analysis - INFO - Successfully listed 4 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:21:15,794 - stress_analysis - INFO - Resetting passwords for 1 admins by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:21:16,080 - stress_analysis - INFO - Successfully reset passwords for 1 admins by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:21:45,230 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:21:45,250 - stress_analysis - INFO - Successfully listed 4 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-13 00:21:45,254 - stress_analysis - INFO - Retrieving analysis results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-13 00:21:45,292 - stress_analysis - INFO - Successfully retrieved results for session 5ad1aed8-a526-488c-9dbf-a51a63390aae
+2025-09-13 15:35:51,383 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-13 15:35:51,498 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-13 15:35:51,508 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-13 15:35:51,623 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-13 15:40:59,362 - stress_analysis - INFO - Processing questionnaire submission for session 4ea92144-17b4-497f-b3b8-8407abeb20dc
+2025-09-13 15:40:59,383 - stress_analysis - INFO - Stress analysis completed for session 4ea92144-17b4-497f-b3b8-8407abeb20dc, total score: 413
+2025-09-13 15:40:59,445 - stress_analysis - INFO - Results saved to database for session 4ea92144-17b4-497f-b3b8-8407abeb20dc
+2025-09-13 15:40:59,491 - stress_analysis - INFO - Retrieving analysis results for session 4ea92144-17b4-497f-b3b8-8407abeb20dc
+2025-09-13 15:40:59,511 - stress_analysis - INFO - Successfully retrieved results for session 4ea92144-17b4-497f-b3b8-8407abeb20dc
+2025-09-13 15:41:38,410 - stress_analysis - INFO - Processing questionnaire submission for session c44c984e-d917-4385-bf18-eb247b5a121d
+2025-09-13 15:41:38,431 - stress_analysis - INFO - Stress analysis completed for session c44c984e-d917-4385-bf18-eb247b5a121d, total score: 255
+2025-09-13 15:41:38,521 - stress_analysis - INFO - Results saved to database for session c44c984e-d917-4385-bf18-eb247b5a121d
+2025-09-13 15:41:38,560 - stress_analysis - INFO - Retrieving analysis results for session c44c984e-d917-4385-bf18-eb247b5a121d
+2025-09-13 15:41:38,579 - stress_analysis - INFO - Successfully retrieved results for session c44c984e-d917-4385-bf18-eb247b5a121d
