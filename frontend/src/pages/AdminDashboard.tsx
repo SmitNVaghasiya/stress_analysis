@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import AdminNavbar from '@/components/AdminNavbar';
+import AdminSidebar from '@/components/AdminSidebar';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { 
@@ -163,31 +163,35 @@ const AdminDashboard = () => {
     // Show detailed results view
     return (
       <div className="min-h-screen bg-gray-50">
-        <AdminNavbar />
-        <div className="container mx-auto px-4 py-8">
-          <div className="mb-6 flex items-center">
-            <Button onClick={() => navigate('/admin/dashboard')} variant="outline">
-              ← Back to Dashboard
-            </Button>
-            {detailedResponse && (
-              <div className="ml-4">
-                <h2 className="text-xl font-bold text-gray-800">User Response Details</h2>
-                <p className="text-gray-600">
-                  Session ID: {detailedResponse.session_id}
-                  {detailedResponse.user_email && (
-                    <span className="ml-4">User: {detailedResponse.user_email}</span>
-                  )}
-                </p>
+        <div className="flex">
+          <AdminSidebar />
+          <div className="flex-1 p-6">
+            <div className="container mx-auto px-4 py-8">
+              <div className="mb-6 flex items-center">
+                <Button onClick={() => navigate('/admin/dashboard')} variant="outline">
+                  ← Back to Dashboard
+                </Button>
+                {detailedResponse && (
+                  <div className="ml-4">
+                    <h2 className="text-xl font-bold text-gray-800">User Response Details</h2>
+                    <p className="text-gray-600">
+                      Session ID: {detailedResponse.session_id}
+                      {detailedResponse.user_email && (
+                        <span className="ml-4">User: {detailedResponse.user_email}</span>
+                      )}
+                    </p>
+                  </div>
+                )}
               </div>
-            )}
+              <StressResults
+                responses={detailedResponse.responses}
+                analysis={detailedResponse}
+                onStartOver={() => navigate('/admin/dashboard')}
+                onDownloadPDF={handleDownloadPDF}
+                onDownloadCSV={handleDownloadCSV}
+              />
+            </div>
           </div>
-          <StressResults
-            responses={detailedResponse.responses}
-            analysis={detailedResponse}
-            onStartOver={() => navigate('/admin/dashboard')}
-            onDownloadPDF={handleDownloadPDF}
-            onDownloadCSV={handleDownloadCSV}
-          />
         </div>
       </div>
     );
@@ -196,15 +200,19 @@ const AdminDashboard = () => {
   if (showChangePassword) {
     return (
       <div className="min-h-screen bg-gray-50">
-        <AdminNavbar />
-        <div className="container mx-auto px-4 py-8">
-          <div className="mb-6 flex items-center">
-            <Button onClick={() => setShowChangePassword(false)} variant="outline">
-              ← Back to Dashboard
-            </Button>
-            <h1 className="text-2xl font-bold text-gray-800 ml-4">Change Password</h1>
+        <div className="flex">
+          <AdminSidebar />
+          <div className="flex-1 p-6">
+            <div className="container mx-auto px-4 py-8">
+              <div className="mb-6 flex items-center">
+                <Button onClick={() => setShowChangePassword(false)} variant="outline">
+                  ← Back to Dashboard
+                </Button>
+                <h1 className="text-2xl font-bold text-gray-800 ml-4">Change Password</h1>
+              </div>
+              <ChangePasswordForm onPasswordChanged={handlePasswordChanged} />
+            </div>
           </div>
-          <ChangePasswordForm onPasswordChanged={handlePasswordChanged} />
         </div>
       </div>
     );
@@ -212,43 +220,8 @@ const AdminDashboard = () => {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <AdminNavbar />
-      
       <div className="flex">
-        {/* Sidebar */}
-        <div className="w-64 bg-white shadow-md h-screen sticky top-0">
-          <div className="p-4">
-            <h2 className="text-lg font-semibold text-gray-800">Admin Dashboard</h2>
-          </div>
-          <nav className="mt-4">
-            <Link 
-              to="/admin/dashboard" 
-              className="block py-2 px-4 text-blue-600 bg-blue-50 border-l-4 border-blue-600"
-            >
-              Dashboard
-            </Link>
-            <Link 
-              to="/admin/responses" 
-              className="block py-2 px-4 text-gray-600 hover:bg-gray-50"
-            >
-              All Responses
-            </Link>
-            <Link 
-              to="/admin/admins" 
-              className="block py-2 px-4 text-gray-600 hover:bg-gray-50"
-            >
-              Admin Management
-            </Link>
-            <button
-              onClick={() => setShowChangePassword(true)}
-              className="w-full text-left block py-2 px-4 text-gray-600 hover:bg-gray-50"
-            >
-              Change Password
-            </button>
-          </nav>
-        </div>
-
-        {/* Main Content */}
+        <AdminSidebar />
         <div className="flex-1 p-6">
           <div className="mb-6">
             <h1 className="text-2xl font-bold text-gray-800">Dashboard Overview</h1>

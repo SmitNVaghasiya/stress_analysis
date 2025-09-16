@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import AdminNavbar from '@/components/AdminNavbar';
+import AdminSidebar from '@/components/AdminSidebar';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -113,37 +113,8 @@ const AdminManagement = () => {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <AdminNavbar />
-      
       <div className="flex">
-        {/* Sidebar */}
-        <div className="w-64 bg-white shadow-md h-screen sticky top-0">
-          <div className="p-4">
-            <h2 className="text-lg font-semibold text-gray-800">Admin Dashboard</h2>
-          </div>
-          <nav className="mt-4">
-            <Link 
-              to="/admin/dashboard" 
-              className="block py-2 px-4 text-gray-600 hover:bg-gray-50"
-            >
-              Dashboard
-            </Link>
-            <Link 
-              to="/admin/responses" 
-              className="block py-2 px-4 text-gray-600 hover:bg-gray-50"
-            >
-              All Responses
-            </Link>
-            <Link 
-              to="/admin/admins" 
-              className="block py-2 px-4 text-blue-600 bg-blue-50 border-l-4 border-blue-600"
-            >
-              Admin Management
-            </Link>
-          </nav>
-        </div>
-
-        {/* Main Content */}
+        <AdminSidebar />
         <div className="flex-1 p-6">
           <div className="mb-6">
             <h1 className="text-2xl font-bold text-gray-800">Admin Management</h1>

@@ -285,7 +285,7 @@ export async function getDashboardResponses(
   return makeRequest<DashboardData>(`/api/dashboard/responses?${params.toString()}`);
 }
 
-interface ResponseDetails {
+export interface ResponseDetails {
   session_id: string;
   user_email?: string;
   timestamp: string;
