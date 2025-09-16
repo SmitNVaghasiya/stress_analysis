@@ -22,17 +22,6 @@ const AdminManagement = () => {
   const navigate = useNavigate();
   const { toast } = useToast();
 
-  useEffect(() => {
-    // Check if admin is logged in
-    const adminData = localStorage.getItem('admin');
-    if (!adminData) {
-      navigate('/admin/login');
-      return;
-    }
-
-    fetchAdmins();
-  }, [navigate, fetchAdmins]);
-
   const fetchAdmins = useCallback(async () => {
     try {
       const response = await listAdmins();
@@ -47,6 +36,17 @@ const AdminManagement = () => {
       setLoading(false);
     }
   }, [setAdmins, toast, setLoading]);
+
+  useEffect(() => {
+    // Check if admin is logged in
+    const adminData = localStorage.getItem('admin');
+    if (!adminData) {
+      navigate('/admin/login');
+      return;
+    }
+
+    fetchAdmins();
+  }, [navigate, fetchAdmins]);
 
   const handleCreateAdmins = async (e: React.FormEvent) => {
     e.preventDefault();
