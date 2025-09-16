@@ -59,9 +59,10 @@ const AdminDashboard = () => {
     fetchData();
   }, [navigate, fetchData]);
 
-  // Fetch detailed response when URL contains session ID
+  // Combined useEffect to handle both URL changes and view state
   useEffect(() => {
     if (urlSessionId) {
+      // If we have a session ID in URL, fetch the detailed response
       const fetchDetailedResponse = async () => {
         setDetailLoading(true);
         try {
@@ -84,21 +85,12 @@ const AdminDashboard = () => {
       };
       
       fetchDetailedResponse();
-    }
-  }, [urlSessionId, navigate, toast]);
-
-  // Reset view when URL session ID is removed
-  useEffect(() => {
-    if (!urlSessionId && viewingDetails) {
+    } else if (viewingDetails) {
+      // If we were viewing details but no session ID, reset the view
       setViewingDetails(false);
       setDetailedResponse(null);
     }
-  }, [urlSessionId, viewingDetails]);
-
-  const handleBackToDashboard = () => {
-    setViewingDetails(false);
-    setDetailedResponse(null);
-  };
+  }, [urlSessionId, navigate, toast, viewingDetails]);
 
   const handleDownloadPDF = async () => {
     if (!detailedResponse) return;
@@ -182,7 +174,7 @@ const AdminDashboard = () => {
           <StressResults
             responses={detailedResponse.responses}
             analysis={detailedResponse}
-            onStartOver={handleBackToDashboard}
+            onStartOver={() => navigate('/admin/dashboard')}
             onDownloadPDF={handleDownloadPDF}
             onDownloadCSV={handleDownloadCSV}
           />
