@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import PublicNavbar from '@/components/PublicNavbar';
 import { Copy, Check } from 'lucide-react';
 
 const Button = ({ onClick, className, children, size = "default" }) => (
@@ -29,20 +30,7 @@ const QRLanding = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
-      {/* Navigation */}
-      <nav className="bg-white shadow-sm">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex justify-between items-center">
-            <h1 className="text-xl font-bold text-blue-600">Stress Analysis</h1>
-            <div className="flex space-x-4">
-              <button className="text-gray-600 hover:text-blue-600">QR Code</button>
-              <button className="text-gray-600 hover:text-blue-600">Assessment Form</button>
-              <button className="text-gray-600 hover:text-blue-600">Dashboard</button>
-              <button className="text-gray-600 hover:text-blue-600">Logout</button>
-            </div>
-          </div>
-        </div>
-      </nav>
+      <PublicNavbar />
       
       <div className="container mx-auto px-4 py-8">
         <div className="max-w-4xl mx-auto text-center">
@@ -120,7 +108,7 @@ const QRLanding = () => {
           </div>
           
           {/* Alternative Access Section */}
-          {/* <div className="bg-white rounded-lg shadow-md p-6 max-w-2xl mx-auto mb-12">
+          <div className="bg-white rounded-lg shadow-md p-6 max-w-2xl mx-auto mb-12">
             <h2 className="text-xl font-semibold text-gray-800 mb-4">Alternative Access</h2>
             <div className="flex items-center gap-3 bg-gray-100 p-3 rounded-lg">
               <div className="flex-1 min-w-0">
@@ -145,7 +133,7 @@ const QRLanding = () => {
                 )}
               </Button>
             </div>
-          </div> */}
+          </div>
           
           <div className="bg-white rounded-lg shadow-md p-6 max-w-2xl mx-auto">
             <h2 className="text-2xl font-semibold text-gray-800 mb-4">About This Assessment</h2>
