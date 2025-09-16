@@ -30,6 +30,8 @@ async def submit_questionnaire(
         timestamp = get_current_timestamp()
         
         log_info(f"Processing questionnaire submission for session {session_id}")
+        log_info(f"User email provided: {questionnaire_input.user_email}")
+        log_info(f"Number of responses: {len(questionnaire_input.responses)}")
 
         # Analyze stress using the new logic
         # Convert Pydantic models to dictionaries for the analyzer
@@ -49,6 +51,9 @@ async def submit_questionnaire(
         # Add user_email if provided
         if questionnaire_input.user_email:
             result_to_save["user_email"] = questionnaire_input.user_email
+            log_info(f"User email saved: {questionnaire_input.user_email}")
+        else:
+            log_info("No user email provided in request")
 
         collection = get_collection()
         collection.insert_one(result_to_save)

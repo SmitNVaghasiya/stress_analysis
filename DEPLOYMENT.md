@@ -39,6 +39,7 @@ The frontend uses the following environment variables:
 4. Configure the service:
    - Name: stress-analysis-backend
    - Runtime: Python 3
+   - Root Directory: `backend`
    - Build Command: `pip install -r requirements.txt`
    - Start Command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
 5. Set environment variables in the "Environment Variables" section:
@@ -77,3 +78,48 @@ After deploying both services:
 2. Redeploy the frontend to apply the new environment variable
 3. Test the application by accessing the frontend URL and submitting a questionnaire
 4. Verify that the backend is correctly processing requests and storing data in MongoDB
+5. Test the admin dashboard functionality:
+   - Access the admin login at `/admin/login`
+   - Use the default admin credentials (smitvaghasiya11280@gmail.com / 123456)
+   - Navigate to the dashboard to view responses
+   - Click "View Details" to see individual response details
+   - Test PDF/CSV export functionality
+
+## Admin Dashboard Features
+
+The deployed application includes a comprehensive admin dashboard with the following features:
+
+1. **Dashboard Overview**: Statistics on total responses, unique users, and response categories
+2. **Response Management**: View all submitted responses with filtering and sorting capabilities
+3. **Detailed Analysis**: Click "View Details" to see complete stress analysis for any response
+4. **Export Functionality**: Download individual response reports in PDF or CSV format
+5. **User Management**: Create and manage admin accounts with different permission levels
+6. **Real-time Updates**: Dashboard automatically refreshes with new submissions
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Admin Login Failed**: 
+   - Ensure the default admin account exists (created automatically on first startup)
+   - Check backend logs for authentication errors
+   - Verify JWT_SECRET is properly configured
+
+2. **View Details Not Working**:
+   - Check that the backend `/api/dashboard/responses/{session_id}` endpoint is accessible
+   - Verify MongoDB connection and data integrity
+
+3. **Export Failures**:
+   - Ensure EXPORT_DIR exists and is writable
+   - Check backend logs for export service errors
+
+4. **CORS Issues**:
+   - Verify ALLOWED_ORIGINS includes your frontend URL
+   - Check browser console for CORS errors
+
+### Monitoring
+
+- Monitor Render dashboard for application health
+- Check MongoDB Atlas for database performance
+- Review backend logs for error patterns
+- Set up alerts for high error rates or performance degradation

@@ -20,6 +20,7 @@ src/
 ### Public Routes
 - `GET /` - Health check
 - `GET /health` - Health check with timestamp
+- `GET /api/questions` - Get questionnaire questions
 - `POST /api/submit-questionnaire` - Submit questionnaire responses
 - `GET /api/results/{session_id}` - Get analysis results by session ID
 - `POST /api/export/{format}` - Export results in CSV or PDF format
@@ -39,6 +40,7 @@ src/
 
 The application uses the following environment variables (defined in .env):
 
+- `GROQ_API_KEY` - Groq API key for LLM functionality
 - `MONGODB_URL` - MongoDB connection string
 - `MONGODB_DATABASE` - MongoDB database name
 - `MONGODB_COLLECTION` - MongoDB collection name
@@ -52,3 +54,25 @@ The application uses the following environment variables (defined in .env):
 - `EXPORT_DIR` - Directory for export files
 - `MAX_EXPORT_AGE_HOURS` - Maximum age for export files
 - `ALLOWED_ORIGINS` - CORS allowed origins
+
+## Admin Authentication
+
+The backend implements JWT-based admin authentication:
+- Admins can log in using email and password
+- JWT tokens are used for authenticated requests
+- Tokens expire based on JWT_EXPIRE setting
+- Default admin account is created on first startup
+
+## Data Management
+
+- Responses are stored in MongoDB with session IDs
+- User email addresses are stored when provided
+- Analysis results are generated using ML and LLM services
+- Export files are automatically cleaned up based on MAX_EXPORT_AGE_HOURS
+
+## Performance Features
+
+- Database connection pooling for efficient MongoDB access
+- Indexes on session_id and timestamp for fast queries
+- Caching mechanisms where appropriate
+- Proper error handling and logging

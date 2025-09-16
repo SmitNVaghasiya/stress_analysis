@@ -18,25 +18,25 @@ def categorize_stress(total_score: int, gender: int) -> Tuple[int, str, str]:
     Categorizes stress level based on total score and gender.
     """
     if gender == 0:  # Male
-        if 0 <= total_score <= 180:
+        if 0 <= total_score <= 186:
             return 0, "Low to Very Low Stress", "Minimal concern"
-        elif 180 < total_score <= 186:
-            return 1, "Moderate Stress", "Needs targeted support"
         elif 186 < total_score <= 192:
+            return 1, "Moderate Stress", "Needs targeted support"
+        elif 192  < total_score <= 204:
             return 2, "High Stress", "Requires attention/counseling"
-        elif 192 < total_score <= 448:
+        elif 204 < total_score <= 448:
             return 3, "Very High Stress", "Needs professional help"
         else:
             return -1, "Unknown", f"Unknown total score {total_score} for Male"
 
     elif gender == 1:  # Female
-        if 0 <= total_score <= 197:
+        if 0 <= total_score <= 199:
             return 0, "Low to Very Low Stress", "Minimal concern"
-        elif 197 < total_score <= 199:
-            return 1, "Moderate Stress", "Needs targeted support"
         elif 199 < total_score <= 203:
+            return 1, "Moderate Stress", "Needs targeted support"
+        elif 203 < total_score <= 210:
             return 2, "High Stress", "Requires attention/counseling"
-        elif 203 < total_score <= 448:
+        elif 210 < total_score <= 448:
             return 3, "Very High Stress", "Needs professional help"
         else:
             return -1, "Unknown", f"Unknown total score {total_score} for Female"

@@ -18,7 +18,7 @@ Frontend (React + TypeScript) ←→ Backend (FastAPI + Python) ←→ ML Model 
 - **💾 Data Persistence**: MongoDB Atlas database for storing sessions and results
 - **📊 Export Functionality**: Download results in CSV or PDF format
 - **🎨 Modern UI**: Beautiful, responsive interface with muted color scheme
-- **🔒 Session Management**: Secure session handling with unique IDs
+- **🔒 Admin Dashboard**: Secure admin interface for managing responses and users
 - **🔄 Auto-Save Progress**: Questionnaire progress saved in browser localStorage
 - **⚡ Optimized Performance**: Connection pooling and database indexing
 
@@ -56,6 +56,7 @@ cp env.example .env
 # - MONGODB_URL
 # - MONGODB_DATABASE
 # - MONGODB_COLLECTION
+# - JWT_SECRET (for admin authentication)
 ```
 
 Start the backend:
@@ -75,13 +76,31 @@ GROQ_API_KEY=your_groq_api_key_here
 MONGODB_URL=your_mongodb_atlas_connection_string
 MONGODB_DATABASE=your_database_name
 MONGODB_COLLECTION=your_collection_name
+JWT_SECRET=your_jwt_secret_key_here
 
 # Optional (defaults shown)
 HOST=0.0.0.0
 PORT=8020
 EXPORT_DIR=exports
 MAX_EXPORT_AGE_HOURS=24
+JWT_EXPIRE=30d
 ```
+
+### Admin Account Security
+
+This application no longer creates default admin accounts with hardcoded passwords for security reasons. 
+To create an admin account, use the secure CLI script:
+
+```bash
+cd backend
+python scripts/create_admin.py --email admin@yourcompany.com
+```
+
+You will be prompted to enter a secure password that meets complexity requirements:
+- At least 8 characters long
+- Contains uppercase and lowercase letters
+- Contains numbers
+- Contains special characters
 
 ### CORS Settings
 
@@ -92,20 +111,32 @@ Backend is configured to accept requests from:
 
 ## 📡 API Endpoints
 
-### Core Endpoints
+### Public Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
+| `GET` | `/` | API status |
+| `GET` | `/health` | Health check |
 | `POST` | `/api/submit-questionnaire` | Submit questionnaire responses |
 | `GET` | `/api/results/{session_id}` | Get analysis results |
+
+### Admin Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `POST` | `/api/admin/login` | Admin authentication |
+| `POST` | `/api/admin/create` | Create new admins |
+| `GET` | `/api/admin/list` | List all admins |
+| `GET` | `/api/dashboard/statistics` | Get dashboard statistics |
+| `GET` | `/api/dashboard/responses` | Get paginated responses |
+| `GET` | `/api/dashboard/responses/{session_id}` | Get detailed response |
 | `POST` | `/api/export/{format}` | Export results (CSV/PDF) |
-| `GET` | `/health` | Health check |
 
 ### Utility Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| `GET` | `/` | API status |
+| `GET` | `/api/questions` | Get questionnaire questions |
 
 ## 🔄 Data Flow
 
@@ -113,7 +144,8 @@ Backend is configured to accept requests from:
 2. **Backend processes** → ML model predicts stress level + LLM provides counseling advice
 3. **Results stored** → Session, responses, and analysis saved to MongoDB
 4. **Frontend displays** → Results shown with stress level, counseling type, urgency, and advice
-5. **Export available** → Users can download CSV or PDF reports
+5. **Admin dashboard** → View all responses and detailed analysis
+6. **Export available** → Users can download CSV or PDF reports
 
 ## 🗄️ Database Schema
 
@@ -121,6 +153,7 @@ Backend is configured to accept requests from:
 
 - **session_id**: Unique identifier for each assessment
 - **timestamp**: When the assessment was submitted
+- **user_email**: Email address provided by user (optional)
 - **responses**: Array of 87 question responses
 - **analysis**: Processed results including stress score and counseling advice
 
@@ -150,11 +183,15 @@ Backend is configured to accept requests from:
 
 ### Pages
 - **Index**: Main application flow (questionnaire → loading → results)
+- **AdminLogin**: Admin authentication page
+- **AdminDashboard**: Admin dashboard with response management
+- **AdminManagement**: Admin user management
 - **NotFound**: 404 error page
 
 ### Components
 - **StressQuestionnaire**: 87-question form with demographic and stress scale options
 - **StressResults**: Analysis results display with export options
+- **AdminNavbar**: Navigation for admin pages
 
 ### Features
 - **Real-time API integration** with backend
@@ -164,6 +201,7 @@ Backend is configured to accept requests from:
 - **Export functionality** using backend services
 - **Auto-save progress** using localStorage
 - **Persistent data** - resumes where you left off after refresh
+- **Admin dashboard** with detailed response viewing
 
 ## 🎨 UI/UX Features
 
@@ -195,6 +233,12 @@ Backend is configured to accept requests from:
    - Verify GROQ_API_KEY in .env file
    - Check API quota and limits
    - System will fall back to rule-based analysis
+
+5. **Admin Login Issues**
+   - Admin accounts must be created using the secure CLI script
+   - Run `python backend/scripts/create_admin.py --email admin@yourcompany.com`
+   - Check backend logs for authentication errors
+   - Verify JWT_SECRET is properly configured
 
 ### Debug Mode
 
@@ -229,8 +273,8 @@ stress-compass-ai/
 
 ### Adding Features
 
-1. **New API endpoints**: Add to `backend/main.py`
-2. **Database changes**: Update `backend/models/schemas.py`
+1. **New API endpoints**: Add to `backend/src/routes/`
+2. **Database changes**: Update `backend/src/models/schemas.py`
 3. **Frontend components**: Create in `frontend/src/components/`
 4. **API integration**: Extend `frontend/src/utils/api.ts`
 

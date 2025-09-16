@@ -15,6 +15,7 @@ import {
 } from '@/utils/api';
 import { useToast } from '@/hooks/use-toast';
 import StressResults from '@/components/StressResults';
+import ChangePasswordForm from '@/components/ChangePasswordForm';
 import { QuestionResponse } from '@/utils/api';
 
 const AdminDashboard = () => {
@@ -25,6 +26,7 @@ const AdminDashboard = () => {
   const [viewingDetails, setViewingDetails] = useState<boolean>(false);
   const [detailedResponse, setDetailedResponse] = useState<ResponseDetails | null>(null);
   const [detailLoading, setDetailLoading] = useState<boolean>(false);
+  const [showChangePassword, setShowChangePassword] = useState<boolean>(false);
   const navigate = useNavigate();
   const { toast } = useToast();
 
@@ -130,6 +132,14 @@ const AdminDashboard = () => {
     }
   };
 
+  const handlePasswordChanged = () => {
+    setShowChangePassword(false);
+    toast({
+      title: "Password Updated",
+      description: "Your password has been successfully changed",
+    });
+  };
+
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center">
@@ -183,6 +193,23 @@ const AdminDashboard = () => {
     );
   }
 
+  if (showChangePassword) {
+    return (
+      <div className="min-h-screen bg-gray-50">
+        <AdminNavbar />
+        <div className="container mx-auto px-4 py-8">
+          <div className="mb-6 flex items-center">
+            <Button onClick={() => setShowChangePassword(false)} variant="outline">
+              ← Back to Dashboard
+            </Button>
+            <h1 className="text-2xl font-bold text-gray-800 ml-4">Change Password</h1>
+          </div>
+          <ChangePasswordForm onPasswordChanged={handlePasswordChanged} />
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-gray-50">
       <AdminNavbar />
@@ -212,6 +239,12 @@ const AdminDashboard = () => {
             >
               Admin Management
             </Link>
+            <button
+              onClick={() => setShowChangePassword(true)}
+              className="w-full text-left block py-2 px-4 text-gray-600 hover:bg-gray-50"
+            >
+              Change Password
+            </button>
           </nav>
         </div>
 
@@ -268,7 +301,7 @@ const AdminDashboard = () => {
                       <div>
                         <h3 className="font-medium">
                           {response.user_email || 'Anonymous'}
-                          {!response.user_email && response.user_email !== undefined && (
+                          {!response.user_email && (
                             <span className="text-xs text-red-500 ml-2">(No email provided)</span>
                           )}
                         </h3>

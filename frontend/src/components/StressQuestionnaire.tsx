@@ -160,8 +160,17 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
       try {
         const parsedData = JSON.parse(savedProgress);
         console.log('Parsed saved data:', parsedData);
+        
+        // Handle both old and new data structures
+        const responsesData = parsedData.responses || parsedData;
+        
+        // Show when the data was last saved (for user feedback)
+        if (parsedData.lastModified) {
+          console.log('Data was last saved at:', parsedData.lastModified);
+        }
+        
         // Set each saved value in the form
-        Object.entries(parsedData).forEach(([key, value]) => {
+        Object.entries(responsesData).forEach(([key, value]) => {
           console.log(`Setting value for ${key}:`, value);
           setValue(key, value, { shouldValidate: true });
         });
@@ -192,7 +201,13 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
     if (hasUserInput) {
       try {
         console.log('Saving responses due to user input:', responses);
-        localStorage.setItem('stressQuestionnaireProgress', JSON.stringify(responses));
+        // Enhanced data structure with metadata
+        const progressData = {
+          responses: responses,
+          lastModified: new Date().toISOString(),
+          version: "1.0"
+        };
+        localStorage.setItem('stressQuestionnaireProgress', JSON.stringify(progressData));
         console.log('Save completed');
       } catch (e) {
         console.error('Error saving progress to localStorage:', e);
@@ -255,9 +270,14 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
         setValue(questionId, value, { shouldValidate: true });
       });
       
-      // Clear saved progress since we're filling with random data
-      localStorage.removeItem('stressQuestionnaireProgress');
-      console.log('Cleared saved progress after filling random data');
+      // Save random data with metadata
+      const progressData = {
+        responses: randomResponses,
+        lastModified: new Date().toISOString(),
+        version: "1.0"
+      };
+      localStorage.setItem('stressQuestionnaireProgress', JSON.stringify(progressData));
+      console.log('Saved random data with metadata');
     } catch (e) {
       console.error('Error filling random data:', e);
     }

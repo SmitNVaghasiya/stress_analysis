@@ -26,7 +26,6 @@ const QRLanding = () => {
           
           <p className="text-lg text-gray-600 mb-10 max-w-2xl mx-auto">
             Scan the QR code below or use the link to start your stress assessment.
-            This assessment helps us understand your stress levels and provide personalized recommendations.
           </p>
           
           <div className="mb-12">

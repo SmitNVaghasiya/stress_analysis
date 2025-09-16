@@ -78,15 +78,34 @@ const Index = () => {
       return;
     }
 
+    // Extract email from responses if available
+    const emailResponse = questionnaireResponses.find(response => 
+      response.questionId === 'D2' || response.questionText === 'Email Address'
+    );
+    
+    // More flexible email validation
+    let userEmail: string | undefined = undefined;
+    if (emailResponse && typeof emailResponse.answer === 'string') {
+      const email = emailResponse.answer.trim();
+      // Basic email validation
+      if (email && email.includes('@') && email.includes('.')) {
+        userEmail = email;
+      }
+    }
+    
+    console.log('Questionnaire responses:', questionnaireResponses);
+    console.log('Email response found:', emailResponse);
+    console.log('Extracted user email:', userEmail);
+
     setCurrentStep('loading');
     setResponses(questionnaireResponses);
     
     try {
-      // Submit questionnaire to backend
-      const analysisResult = await submitQuestionnaire(questionnaireResponses); // Directly get AnalysisResult
+      // Submit questionnaire to backend with user email
+      const analysisResult = await submitQuestionnaire(questionnaireResponses, userEmail);
       setSessionId(analysisResult.session_id);
       
-      setAnalysis(analysisResult); // Use the analysisResult directly
+      setAnalysis(analysisResult);
       setCurrentStep('results');
       
       // Navigate to results page with session ID
@@ -94,7 +113,7 @@ const Index = () => {
       
       toast({
         title: "Analysis Complete",
-        description: "Your stress assessment has been successfully analyzed.", // Updated message
+        description: "Your stress assessment has been successfully analyzed.",
       });
       
     } catch (error) {

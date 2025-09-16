@@ -580,3 +580,170 @@ pymongo.errors._OperationCancelled: operation cancelled
 2025-09-16 16:20:40,014 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
 2025-09-16 16:20:40,022 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
 2025-09-16 16:20:40,151 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:21:49,479 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:21:49,636 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:21:49,638 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:21:49,919 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:21:49,926 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:21:49,953 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:21:59,301 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:21:59,479 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:21:59,484 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:21:59,627 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:21:59,630 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:21:59,656 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:22:53,705 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:53,947 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:53,947 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:22:54,356 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:54,356 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:22:54,389 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:22:56,974 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:57,177 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:57,181 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:22:57,411 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:59,494 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:59,802 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:22:59,804 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:22:59,865 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:22:59,868 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:23:00,173 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:00,738 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:00,899 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:00,901 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:23:01,580 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:04,269 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:04,427 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:04,430 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:23:04,595 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:06,072 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:06,275 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:06,276 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:23:06,426 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:06,428 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:23:06,456 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:23:07,299 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:07,463 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:23:07,466 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:23:07,647 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:32:24,606 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:32:24,788 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:32:24,792 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:32:24,926 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:33:37,621 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:33:37,753 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:33:37,756 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:33:37,924 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:34:29,303 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:34:29,490 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:34:29,496 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:34:29,625 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:37:15,598 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:37:15,758 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:37:15,763 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:37:15,988 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:39:32,979 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:39:33,151 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:39:33,154 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:39:33,293 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:39:33,302 - stress_analysis - INFO - Retrieving analysis results for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:39:33,329 - stress_analysis - INFO - Successfully retrieved results for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:43:21,970 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:43:22,218 - stress_analysis - ERROR - Login failed: name 'log_warning' is not defined
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\src\routes\admin.py", line 58, in admin_login
+    log_warning(f"Admin login failed - invalid password for email: {clean_email}")
+    ^^^^^^^^^^^
+NameError: name 'log_warning' is not defined
+2025-09-16 16:49:14,810 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:49:15,271 - stress_analysis - WARNING - Admin login failed - invalid password for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:49:15,271 - stress_analysis - ERROR - Login failed: 401: Incorrect email or password
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\src\routes\admin.py", line 59, in admin_login
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Incorrect email or password
+2025-09-16 16:55:53,762 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:55:54,002 - stress_analysis - WARNING - Admin login failed - invalid password for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:55:54,003 - stress_analysis - ERROR - Login failed: 401: Incorrect email or password
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\src\routes\admin.py", line 64, in admin_login
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Incorrect email or password
+2025-09-16 16:56:21,075 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:56:21,476 - stress_analysis - WARNING - Admin login failed - invalid password for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:56:21,483 - stress_analysis - ERROR - Login failed: 401: Incorrect email or password
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\src\routes\admin.py", line 64, in admin_login
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Incorrect email or password
+2025-09-16 16:56:34,872 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:56:35,113 - stress_analysis - WARNING - Admin login failed - invalid password for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:56:35,114 - stress_analysis - ERROR - Login failed: 401: Incorrect email or password
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\src\routes\admin.py", line 64, in admin_login
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Incorrect email or password
+2025-09-16 16:59:25,949 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:26,288 - stress_analysis - INFO - Admin login successful for email: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:26,316 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:26,522 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:26,524 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:59:26,653 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:43,285 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:59:43,629 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:43,631 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:43,897 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:59:43,899 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:59:43,945 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:59:43,970 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:59:44,040 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 17:31:28,842 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:29,077 - stress_analysis - INFO - Password reset required for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:41,641 - stress_analysis - INFO - Password reset confirmation for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:41,907 - stress_analysis - INFO - Password successfully reset for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:50,137 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:50,494 - stress_analysis - INFO - Admin login successful for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:50,539 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:50,960 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:31:50,963 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:31:51,152 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:37:41,458 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:37:41,704 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:37:41,706 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:37:41,869 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:41,843 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:42,309 - stress_analysis - INFO - Admin login successful for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:42,331 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:42,877 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:42,879 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:43:43,222 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:49,869 - stress_analysis - INFO - Admin login attempt for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:50,236 - stress_analysis - INFO - Admin login successful for email: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:50,256 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:50,440 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:43:50,444 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:43:50,605 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:56:54,650 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:56:54,900 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:56:54,907 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:56:55,080 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:23,178 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:23,600 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:23,607 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:57:23,910 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:48,371 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:48,593 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:48,602 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:57:49,168 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:53,518 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:53,870 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 17:57:53,873 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 17:57:54,092 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 18:08:45,652 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 18:08:45,820 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 18:08:45,827 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 18:08:45,953 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 18:08:52,324 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 18:08:52,487 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 18:08:52,494 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 18:08:52,756 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com

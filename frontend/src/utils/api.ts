@@ -74,6 +74,20 @@ export interface AdminCreateRequest {
   permission_level: 'read-only' | 'full-access';
 }
 
+export interface PasswordResetRequest {
+  email: string;
+}
+
+export interface PasswordResetConfirm {
+  email: string;
+  new_password: string;
+}
+
+export interface PasswordChangeRequest {
+  current_password: string;
+  new_password: string;
+}
+
 export interface AdminResponse {
   id: string;
   email: string;
@@ -90,6 +104,7 @@ export interface AdminLoginResponse {
     email: string;
     permission_level: 'read-only' | 'full-access';
   };
+  password_reset_required?: boolean;
 }
 
 export interface AdminCreateResponse {
@@ -168,6 +183,27 @@ export async function listAdmins(): Promise<{admins: Array<{
   last_login: string | null;
 }>}> {
   return makeRequest('/api/admin/list');
+}
+
+export async function requestPasswordReset(request: PasswordResetRequest): Promise<{message: string}> {
+  return makeRequest<{message: string}>('/api/admin/reset-password-request', {
+    method: 'POST',
+    body: JSON.stringify(request),
+  });
+}
+
+export async function confirmPasswordReset(request: PasswordResetConfirm): Promise<{message: string}> {
+  return makeRequest<{message: string}>('/api/admin/reset-password-confirm', {
+    method: 'POST',
+    body: JSON.stringify(request),
+  });
+}
+
+export async function changePassword(request: PasswordChangeRequest): Promise<{message: string}> {
+  return makeRequest<{message: string}>('/api/admin/change-password', {
+    method: 'POST',
+    body: JSON.stringify(request),
+  });
 }
 
 // Submit questionnaire and get session ID
