@@ -1,33 +1,32 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import AdminNavbar from '@/components/AdminNavbar';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { 
   getDashboardStatistics, 
   getDashboardResponses,
+  getResponseDetails,
+  exportResults,
+  downloadFile,
   type DashboardStatistics,
-  type DashboardResponse
+  type DashboardResponse,
+  type ResponseDetails
 } from '@/utils/api';
 import { useToast } from '@/hooks/use-toast';
+import StressResults from '@/components/StressResults';
+import { QuestionResponse } from '@/utils/api';
 
 const AdminDashboard = () => {
+  const { sessionId: urlSessionId } = useParams<{ sessionId?: string }>();
   const [stats, setStats] = useState<DashboardStatistics | null>(null);
   const [responses, setResponses] = useState<DashboardResponse[]>([]);
   const [loading, setLoading] = useState(true);
+  const [viewingDetails, setViewingDetails] = useState<boolean>(false);
+  const [detailedResponse, setDetailedResponse] = useState<ResponseDetails | null>(null);
+  const [detailLoading, setDetailLoading] = useState<boolean>(false);
   const navigate = useNavigate();
   const { toast } = useToast();
-
-  useEffect(() => {
-    // Check if admin is logged in
-    const adminData = localStorage.getItem('admin');
-    if (!adminData) {
-      navigate('/admin/login');
-      return;
-    }
-
-    fetchData();
-  }, [navigate, fetchData]);
 
   const fetchData = useCallback(async () => {
     try {
@@ -49,10 +48,145 @@ const AdminDashboard = () => {
     }
   }, [setStats, setResponses, toast]);
 
+  useEffect(() => {
+    // Check if admin is logged in
+    const adminData = localStorage.getItem('admin');
+    if (!adminData) {
+      navigate('/admin/login');
+      return;
+    }
+
+    fetchData();
+  }, [navigate, fetchData]);
+
+  // Fetch detailed response when URL contains session ID
+  useEffect(() => {
+    if (urlSessionId) {
+      const fetchDetailedResponse = async () => {
+        setDetailLoading(true);
+        try {
+          const details = await getResponseDetails(urlSessionId);
+          console.log('Received details:', details);
+          setDetailedResponse(details);
+          setViewingDetails(true);
+        } catch (error) {
+          console.error('Error fetching response details:', error);
+          toast({
+            title: "Error",
+            description: "Failed to fetch response details",
+            variant: "destructive",
+          });
+          // Navigate back to dashboard if fetch fails
+          navigate('/admin/dashboard');
+        } finally {
+          setDetailLoading(false);
+        }
+      };
+      
+      fetchDetailedResponse();
+    }
+  }, [urlSessionId, navigate, toast]);
+
+  // Reset view when URL session ID is removed
+  useEffect(() => {
+    if (!urlSessionId && viewingDetails) {
+      setViewingDetails(false);
+      setDetailedResponse(null);
+    }
+  }, [urlSessionId, viewingDetails]);
+
+  const handleBackToDashboard = () => {
+    setViewingDetails(false);
+    setDetailedResponse(null);
+  };
+
+  const handleDownloadPDF = async () => {
+    if (!detailedResponse) return;
+    
+    try {
+      const blob = await exportResults(detailedResponse.session_id, 'pdf');
+      downloadFile(blob, `stress-analysis-${detailedResponse.session_id}.pdf`);
+      toast({
+        title: "Download Complete",
+        description: "PDF report downloaded successfully",
+      });
+    } catch (error) {
+      toast({
+        title: "Download Failed",
+        description: "Failed to download PDF report",
+        variant: "destructive",
+      });
+    }
+  };
+
+  const handleDownloadCSV = async () => {
+    if (!detailedResponse) return;
+    
+    try {
+      const blob = await exportResults(detailedResponse.session_id, 'csv');
+      downloadFile(blob, `stress-analysis-${detailedResponse.session_id}.csv`);
+      toast({
+        title: "Download Complete",
+        description: "CSV report downloaded successfully",
+      });
+    } catch (error) {
+      toast({
+        title: "Download Failed",
+        description: "Failed to download CSV report",
+        variant: "destructive",
+      });
+    }
+  };
+
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-gray-900"></div>
+      </div>
+    );
+  }
+
+  if (viewingDetails && detailLoading) {
+    return (
+      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+        <div className="text-center">
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-gray-900 mx-auto"></div>
+          <p className="mt-4 text-gray-600">Loading response details...</p>
+        </div>
+      </div>
+    );
+  }
+
+  if (viewingDetails && detailedResponse) {
+    // Show detailed results view
+    return (
+      <div className="min-h-screen bg-gray-50">
+        <AdminNavbar />
+        <div className="container mx-auto px-4 py-8">
+          <div className="mb-6 flex items-center">
+            <Button onClick={() => navigate('/admin/dashboard')} variant="outline">
+              ← Back to Dashboard
+            </Button>
+            {detailedResponse && (
+              <div className="ml-4">
+                <h2 className="text-xl font-bold text-gray-800">User Response Details</h2>
+                <p className="text-gray-600">
+                  Session ID: {detailedResponse.session_id}
+                  {detailedResponse.user_email && (
+                    <span className="ml-4">User: {detailedResponse.user_email}</span>
+                  )}
+                </p>
+              </div>
+            )}
+          </div>
+          <StressResults
+            responses={detailedResponse.responses}
+            analysis={detailedResponse}
+            onStartOver={handleBackToDashboard}
+            onDownloadPDF={handleDownloadPDF}
+            onDownloadCSV={handleDownloadCSV}
+          />
+        </div>
       </div>
     );
   }
@@ -137,10 +271,18 @@ const AdminDashboard = () => {
             <CardContent>
               <div className="space-y-4">
                 {responses.map((response) => (
-                  <div key={response.session_id} className="border rounded-lg p-4">
+                  <div key={response.session_id} className="border rounded-lg p-4 hover:shadow-md transition-shadow">
                     <div className="flex justify-between items-start">
                       <div>
-                        <h3 className="font-medium">{response.user_email || 'Anonymous'}</h3>
+                        <h3 className="font-medium">
+                          {response.user_email || 'Anonymous'}
+                          {!response.user_email && response.user_email !== undefined && (
+                            <span className="text-xs text-red-500 ml-2">(No email provided)</span>
+                          )}
+                        </h3>
+                        <p className="text-xs text-gray-500 font-mono">
+                          Session: {response.session_id}
+                        </p>
                         <p className="text-sm text-gray-500">{new Date(response.timestamp).toLocaleString()}</p>
                       </div>
                       <span className="px-2 py-1 bg-blue-100 text-blue-800 rounded-full text-sm">
@@ -149,7 +291,11 @@ const AdminDashboard = () => {
                     </div>
                     <div className="mt-2 flex justify-between items-center">
                       <span className="font-medium">Score: {response.total_score}</span>
-                      <Button variant="outline" size="sm">
+                      <Button 
+                        variant="outline" 
+                        size="sm" 
+                        onClick={() => navigate(`/admin/dashboard/${response.session_id}`)}
+                      >
                         View Details
                       </Button>
                     </div>

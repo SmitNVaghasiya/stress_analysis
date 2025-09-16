@@ -121,3 +121,40 @@ async def get_dashboard_responses(
     except Exception as e:
         log_exception(f"Failed to get responses: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Failed to get responses: {str(e)}")
+
+@router.get("/api/dashboard/responses/{session_id}")
+async def get_dashboard_response_detail(
+    session_id: str,
+    current_admin: str = Depends(get_current_admin)
+):
+    try:
+        log_info(f"Retrieving dashboard response detail for admin: {current_admin}, session_id: {session_id}")
+        
+        collection = get_collection()
+        response = collection.find_one({"session_id": session_id})
+
+        if not response:
+            log_warning(f"Response not found for session {session_id}")
+            raise HTTPException(status_code=404, detail="Response not found")
+
+        # Format response with full details including responses data
+        formatted_response = {
+            "session_id": response["session_id"],
+            "user_email": response.get("user_email"),
+            "timestamp": response["timestamp"],
+            "total_score": response["analysis"].get("total_score"),
+            "gender": response["analysis"].get("gender"),
+            "category_id": response["analysis"].get("category_id"),
+            "category_string": response["analysis"].get("category_string"),
+            "counselling_message": response["analysis"].get("counselling_message"),
+            "responses": response.get("responses", [])  # Include full responses data for detailed view
+        }
+        
+        log_info(f"Successfully retrieved response detail for session {session_id}")
+        return formatted_response
+    except PyMongoError as e:
+        log_exception(f"Database error retrieving response detail: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"Database error: {str(e)}")
+    except Exception as e:
+        log_exception(f"Failed to get response detail: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"Failed to get response detail: {str(e)}")

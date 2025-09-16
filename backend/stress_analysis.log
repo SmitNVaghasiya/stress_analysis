@@ -383,3 +383,200 @@ pymongo.errors.ServerSelectionTimeoutError: ac-crb3w4v-shard-00-00.u9fpxqt.mongo
 2025-09-16 15:33:55,163 - stress_analysis - INFO - Results saved to database for session 6e3afc33-5075-4914-a250-81e052400fe4
 2025-09-16 15:33:55,192 - stress_analysis - INFO - Retrieving analysis results for session 6e3afc33-5075-4914-a250-81e052400fe4
 2025-09-16 15:33:55,269 - stress_analysis - INFO - Successfully retrieved results for session 6e3afc33-5075-4914-a250-81e052400fe4
+2025-09-16 15:54:49,606 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:54:49,849 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:54:49,853 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:54:49,982 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:55:17,553 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:55:17,873 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:55:17,875 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:55:18,006 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:59:51,798 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:59:52,098 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:59:52,100 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:59:52,265 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:00:11,430 - stress_analysis - INFO - Processing questionnaire submission for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:00:11,440 - stress_analysis - INFO - Stress analysis completed for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171, total score: 221
+2025-09-16 16:00:11,492 - stress_analysis - INFO - Results saved to database for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:00:11,514 - stress_analysis - INFO - Retrieving analysis results for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:00:11,542 - stress_analysis - INFO - Successfully retrieved results for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:03:26,948 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:03:27,165 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:03:27,175 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:03:27,364 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:03:28,648 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:03:28,680 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:03:40,280 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:03:40,449 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:03:40,452 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:03:40,586 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:03:43,092 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:03:43,122 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:04:42,616 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:04:42,686 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:06:09,015 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:06:09,421 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:06:09,424 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:06:09,937 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:06:12,558 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:06:12,639 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:08:40,635 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:08:41,236 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:08:41,239 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:08:41,645 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:10:24,601 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:10:24,886 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:10:24,886 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:10:25,046 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:20,302 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:20,475 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:20,478 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:11:20,632 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:24,158 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:24,688 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:24,691 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:11:25,130 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:29,736 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:30,214 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:30,218 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:11:30,626 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:36,102 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:36,577 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:36,580 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:11:36,974 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:38,923 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:39,417 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:11:39,422 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:11:39,830 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:12:05,463 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:12:06,126 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:12:06,130 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:12:06,573 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:12:36,644 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:12:50,444 - pymongo.client - ERROR - MongoClient background task encountered an error:
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2248, in _process_periodic_tasks
+    self._topology.update_pool()
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 688, in update_pool
+    server.pool.remove_stale_sockets(generation)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 997, in remove_stale_sockets
+    conn = self.connect()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 1091, in connect
+    conn.authenticate()
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 564, in authenticate
+    auth.authenticate(creds, self, reauthenticate=reauthenticate)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\auth.py", line 450, in authenticate
+    auth_func(credentials, conn)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\auth.py", line 355, in _authenticate_default
+    return _authenticate_scram(credentials, conn, "SCRAM-SHA-1")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\auth.py", line 135, in _authenticate_scram
+    res = conn.command(source, cmd)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\helpers.py", line 47, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 480, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 452, in command
+    return command(
+           ^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\network.py", line 198, in command
+    reply = receive_message(conn, request_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 659, in receive_message
+    length, _, response_to, op_code = _UNPACK_HEADER(receive_data(conn, 16, deadline))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 124, in receive_data
+    wait_for_read(conn, deadline)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 99, in wait_for_read
+    raise _OperationCancelled("operation cancelled")
+pymongo.errors._OperationCancelled: operation cancelled
+2025-09-16 16:12:52,460 - pymongo.client - ERROR - MongoClient background task encountered an error:
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2248, in _process_periodic_tasks
+    self._topology.update_pool()
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 688, in update_pool
+    server.pool.remove_stale_sockets(generation)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 997, in remove_stale_sockets
+    conn = self.connect()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 1086, in connect
+    conn.hello()
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 297, in hello
+    return self._hello(None, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 339, in _hello
+    doc = self.command("admin", cmd, publish_events=False, exhaust_allowed=awaitable)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\helpers.py", line 47, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 480, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 452, in command
+    return command(
+           ^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\network.py", line 198, in command
+    reply = receive_message(conn, request_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 659, in receive_message
+    length, _, response_to, op_code = _UNPACK_HEADER(receive_data(conn, 16, deadline))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 124, in receive_data
+    wait_for_read(conn, deadline)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 99, in wait_for_read
+    raise _OperationCancelled("operation cancelled")
+pymongo.errors._OperationCancelled: operation cancelled
+2025-09-16 16:12:53,254 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:12:53,258 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:12:53,658 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:13:57,317 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:13:57,398 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:16:04,934 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:16:05,429 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:16:05,431 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:16:05,878 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:16:52,303 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:16:52,772 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:16:52,774 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:16:53,172 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:20,314 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:20,506 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:20,508 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:17:20,652 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:27,603 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:27,771 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:27,773 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:17:27,982 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:35,303 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:35,752 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:35,754 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:17:36,046 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:54,620 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:54,812 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:17:54,814 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:17:54,968 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:18:31,742 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:18:31,922 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:18:31,925 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:18:32,084 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:18:49,675 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:18:49,852 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:18:49,856 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:18:50,010 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:19:30,309 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:19:30,466 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:19:30,474 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:19:30,616 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:20:38,117 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:20:38,365 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:20:38,375 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:20:38,606 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:20:39,751 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:20:39,960 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 16:20:39,964 - stress_analysis - INFO - Retrieving dashboard response detail for admin: smitvaghasiya11280@gmail.com, session_id: 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:20:40,014 - stress_analysis - INFO - Successfully retrieved response detail for session 4c8ff6c0-4df1-4b9c-9397-87ab6a78c171
+2025-09-16 16:20:40,022 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 16:20:40,151 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com

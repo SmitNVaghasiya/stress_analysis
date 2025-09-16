@@ -45,6 +45,10 @@ async def submit_questionnaire(
             "responses": [res.dict() for res in questionnaire_input.responses], # Store raw responses
             "analysis": analysis_data # Store analysis results
         }
+        
+        # Add user_email if provided
+        if questionnaire_input.user_email:
+            result_to_save["user_email"] = questionnaire_input.user_email
 
         collection = get_collection()
         collection.insert_one(result_to_save)
@@ -52,7 +56,7 @@ async def submit_questionnaire(
         log_info(f"Results saved to database for session {session_id}")
 
         # Return the analysis result in the expected format
-        return AnalysisResult(
+        result = AnalysisResult(
             session_id=session_id,
             total_score=analysis_data["total_score"],
             gender=analysis_data["gender"],
@@ -62,6 +66,8 @@ async def submit_questionnaire(
             timestamp=timestamp,
             responses=questionnaire_input.responses  # Include responses for detailed display
         )
+        
+        return result
 
     except PyMongoError as e:
         log_exception(f"Database error during questionnaire submission: {str(e)}")

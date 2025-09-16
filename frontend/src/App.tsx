@@ -24,6 +24,7 @@ const App = () => (
           <Route path="/results/:sessionId" element={<Index />} />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin/dashboard" element={<AdminDashboard />} />
+          <Route path="/admin/dashboard/:sessionId" element={<AdminDashboard />} />
           <Route path="/admin/admins" element={<AdminManagement />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
