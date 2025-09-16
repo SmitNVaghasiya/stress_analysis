@@ -85,7 +85,7 @@ export const runLLMAnalysis = async (
   }
 
   // Generate personalized advice
-  let advice = generatePersonalizedAdvice(responses, mlResult.stressLevel, counselingType, highStressAreas);
+  const advice = generatePersonalizedAdvice(responses, mlResult.stressLevel, counselingType, highStressAreas);
 
   return {
     stressLevel: mlResult.stressLevel as 'Low' | 'Medium' | 'High',

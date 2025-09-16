@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import AdminNavbar from '@/components/AdminNavbar';
 import { Button } from '@/components/ui/button';
@@ -27,9 +27,9 @@ const AdminDashboard = () => {
     }
 
     fetchData();
-  }, [navigate]);
+  }, [navigate, fetchData]);
 
-  const fetchData = async () => {
+  const fetchData = useCallback(async () => {
     try {
       const [statsData, responsesData] = await Promise.all([
         getDashboardStatistics(),
@@ -47,7 +47,7 @@ const AdminDashboard = () => {
     } finally {
       setLoading(false);
     }
-  };
+  }, [setStats, setResponses, toast]);
 
   if (loading) {
     return (

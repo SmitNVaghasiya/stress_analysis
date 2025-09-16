@@ -171,3 +171,215 @@ AttributeError: module 'jwt' has no attribute 'encode'
 2025-09-13 15:41:38,521 - stress_analysis - INFO - Results saved to database for session c44c984e-d917-4385-bf18-eb247b5a121d
 2025-09-13 15:41:38,560 - stress_analysis - INFO - Retrieving analysis results for session c44c984e-d917-4385-bf18-eb247b5a121d
 2025-09-13 15:41:38,579 - stress_analysis - INFO - Successfully retrieved results for session c44c984e-d917-4385-bf18-eb247b5a121d
+2025-09-16 14:36:25,203 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:36:25,686 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:36:25,686 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 14:36:26,085 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:23,309 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:23,786 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:23,787 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 14:37:24,187 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:26,046 - stress_analysis - INFO - Listing admins requested by admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:26,125 - stress_analysis - INFO - Successfully listed 4 admins for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:29,469 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:29,932 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 14:37:29,936 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 14:37:30,364 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:01:48,535 - pymongo.client - ERROR - MongoClient background task encountered an error:
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\pool_shared.py", line 397, in _configured_socket_interface
+    ssl_sock = ssl_context.wrap_socket(sock, server_hostname=host)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\programs\Python\Python311\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\programs\Python\Python311\Lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "F:\programs\Python\Python311\Lib\ssl.py", line 1382, in do_handshake
+    self._sslobj.do_handshake()
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2248, in _process_periodic_tasks
+    self._topology.update_pool()
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 688, in update_pool
+    server.pool.remove_stale_sockets(generation)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 997, in remove_stale_sockets
+    conn = self.connect()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 1051, in connect
+    networking_interface = _configured_socket_interface(self.address, self.opts)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\pool_shared.py", line 411, in _configured_socket_interface
+    _raise_connection_failure(address, exc, "SSL handshake failed: ", timeout_details=details)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\pool_shared.py", line 152, in _raise_connection_failure
+    raise AutoReconnect(msg) from error
+pymongo.errors.AutoReconnect: SSL handshake failed: ac-crb3w4v-shard-00-00.u9fpxqt.mongodb.net:27017: [WinError 10054] An existing connection was forcibly closed by the remote host (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 10000.0ms)
+2025-09-16 15:01:48,553 - pymongo.client - ERROR - MongoClient background task encountered an error:
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 452, in command
+    return command(
+           ^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\network.py", line 198, in command
+    reply = receive_message(conn, request_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 659, in receive_message
+    length, _, response_to, op_code = _UNPACK_HEADER(receive_data(conn, 16, deadline))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\network_layer.py", line 160, in receive_data
+    raise OSError("connection closed")
+OSError: connection closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2248, in _process_periodic_tasks
+    self._topology.update_pool()
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 688, in update_pool
+    server.pool.remove_stale_sockets(generation)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 997, in remove_stale_sockets
+    conn = self.connect()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 1091, in connect
+    conn.authenticate()
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 564, in authenticate
+    auth.authenticate(creds, self, reauthenticate=reauthenticate)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\auth.py", line 450, in authenticate
+    auth_func(credentials, conn)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\auth.py", line 355, in _authenticate_default
+    return _authenticate_scram(credentials, conn, "SCRAM-SHA-1")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\auth.py", line 135, in _authenticate_scram
+    res = conn.command(source, cmd)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\helpers.py", line 47, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 480, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\pool.py", line 662, in _raise_connection_failure
+    _raise_connection_failure(self.address, error, timeout_details=details)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\pool_shared.py", line 152, in _raise_connection_failure
+    raise AutoReconnect(msg) from error
+pymongo.errors.AutoReconnect: ac-crb3w4v-shard-00-02.u9fpxqt.mongodb.net:27017: connection closed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 10000.0ms)
+2025-09-16 15:01:52,341 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:02:04,749 - stress_analysis - ERROR - Database error retrieving dashboard responses: ac-crb3w4v-shard-00-00.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),ac-crb3w4v-shard-00-01.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),ac-crb3w4v-shard-00-02.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 68c9288ccc50c0403cf68417, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-crb3w4v-shard-00-00.u9fpxqt.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-crb3w4v-shard-00-00.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-crb3w4v-shard-00-01.u9fpxqt.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-crb3w4v-shard-00-01.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-crb3w4v-shard-00-02.u9fpxqt.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-crb3w4v-shard-00-02.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>]>
+Traceback (most recent call last):
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\src\routes\dashboard.py", line 102, in get_dashboard_responses
+    responses = list(collection.find(query).sort(sort).skip(skip).limit(limit))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\cursor.py", line 1289, in __next__
+    return self.next()
+           ^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\cursor.py", line 1265, in next
+    if len(self._data) or self._refresh():
+                          ^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\cursor.py", line 1213, in _refresh
+    self._send_message(q)
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\cursor.py", line 1108, in _send_message
+    response = client._run_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1938, in _run_operation
+    return self._retryable_read(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2047, in _retryable_read
+    return self._retry_internal(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\_csot.py", line 125, in csot_wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2014, in _retry_internal
+    ).run()
+      ^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2765, in run
+    return self._read() if self._is_read else self._write()
+           ^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2910, in _read
+    self._server = self._get_server()
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 2858, in _get_server
+    return self._client._select_server(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\mongo_client.py", line 1833, in _select_server
+    server = topology.select_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 409, in select_server
+    server = self._select_server(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 387, in _select_server
+    servers = self.select_servers(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 294, in select_servers
+    server_descriptions = self._select_servers_loop(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smitv\OneDrive\Desktop\Clg Projects\meical_project_main\backend\venv\Lib\site-packages\pymongo\synchronous\topology.py", line 344, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: ac-crb3w4v-shard-00-00.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),ac-crb3w4v-shard-00-01.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms),ac-crb3w4v-shard-00-02.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 68c9288ccc50c0403cf68417, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-crb3w4v-shard-00-00.u9fpxqt.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-crb3w4v-shard-00-00.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-crb3w4v-shard-00-01.u9fpxqt.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-crb3w4v-shard-00-01.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>, <ServerDescription ('ac-crb3w4v-shard-00-02.u9fpxqt.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('ac-crb3w4v-shard-00-02.u9fpxqt.mongodb.net:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 10000.0ms, connectTimeoutMS: 10000.0ms)')>]>
+2025-09-16 15:02:04,995 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:02:10,327 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:02:10,425 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:02:10,920 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:02:10,924 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:02:11,588 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:15:47,297 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:15:47,551 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:15:47,555 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:15:47,688 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:20,582 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:20,824 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:20,827 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:16:20,962 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:33,541 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:33,842 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:33,847 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:16:34,004 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:43,808 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:43,973 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:16:43,976 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:16:44,108 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:15,621 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:18:15,763 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:15,765 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:16,017 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:31,302 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:31,461 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:31,465 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:18:31,659 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:51,599 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:51,778 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:18:51,781 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:18:51,976 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:19:36,546 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:19:36,709 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:19:36,719 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:19:36,894 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:20:26,306 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:20:26,502 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:20:26,505 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:20:26,638 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:20:29,005 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:20:29,182 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:20:29,185 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:20:29,341 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:24:27,626 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:24:27,859 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:24:27,859 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:24:28,018 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:24:51,638 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:24:52,108 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:24:52,108 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:24:52,261 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:25:04,888 - stress_analysis - INFO - Retrieving dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:25:05,091 - stress_analysis - INFO - Successfully retrieved dashboard statistics for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:25:05,093 - stress_analysis - INFO - Retrieving dashboard responses for admin: smitvaghasiya11280@gmail.com, page: 1, limit: 10
+2025-09-16 15:25:05,219 - stress_analysis - INFO - Successfully retrieved 10 dashboard responses for admin: smitvaghasiya11280@gmail.com
+2025-09-16 15:33:55,031 - stress_analysis - INFO - Processing questionnaire submission for session 6e3afc33-5075-4914-a250-81e052400fe4
+2025-09-16 15:33:55,039 - stress_analysis - INFO - Stress analysis completed for session 6e3afc33-5075-4914-a250-81e052400fe4, total score: 230
+2025-09-16 15:33:55,163 - stress_analysis - INFO - Results saved to database for session 6e3afc33-5075-4914-a250-81e052400fe4
+2025-09-16 15:33:55,192 - stress_analysis - INFO - Retrieving analysis results for session 6e3afc33-5075-4914-a250-81e052400fe4
+2025-09-16 15:33:55,269 - stress_analysis - INFO - Successfully retrieved results for session 6e3afc33-5075-4914-a250-81e052400fe4

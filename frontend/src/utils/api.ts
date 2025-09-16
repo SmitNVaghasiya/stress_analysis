@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:8020';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8020';
 
 export interface QuestionResponse {
   questionId: string;
@@ -210,9 +210,24 @@ export async function healthCheck(): Promise<{ status: string; timestamp: string
   return makeRequest<{ status: string; timestamp: string }>('/health');
 }
 
+interface QuestionCluster {
+  cluster_name: string;
+  entry_question: string;
+  description: string;
+  questions: string[];
+  note?: string;
+}
+
+interface QuestionsData {
+  stress_question_clusters: Record<string, QuestionCluster>;
+  response_mapping: Record<string, string>;
+  stress_levels: Record<string, string>;
+  demographic_factors: Record<string, string[]>;
+}
+
 // Get questions data
-export async function getQuestions(): Promise<any> {
-  return makeRequest<any>('/api/questions');
+export async function getQuestions(): Promise<QuestionsData> {
+  return makeRequest<QuestionsData>('/api/questions');
 }
 
 // Get all responses for dashboard
@@ -234,9 +249,21 @@ export async function getDashboardResponses(
   return makeRequest<DashboardData>(`/api/dashboard/responses?${params.toString()}`);
 }
 
+interface ResponseDetails {
+  session_id: string;
+  user_email?: string;
+  timestamp: string;
+  total_score: number;
+  gender: number;
+  category_id: number;
+  category_string: string;
+  counselling_message: string;
+  responses: QuestionResponse[];
+}
+
 // Get detailed response information
-export async function getResponseDetails(sessionId: string): Promise<any> {
-  return makeRequest<any>(`/api/dashboard/responses/${sessionId}`);
+export async function getResponseDetails(sessionId: string): Promise<ResponseDetails> {
+  return makeRequest<ResponseDetails>(`/api/dashboard/responses/${sessionId}`);
 }
 
 // Get dashboard statistics

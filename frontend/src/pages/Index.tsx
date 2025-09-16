@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import StressQuestionnaire from '@/components/StressQuestionnaire';
 import StressResults from '@/components/StressResults';
 import { 
@@ -23,19 +23,7 @@ const Index = () => {
   const [isBackendConnected, setIsBackendConnected] = useState<boolean | null>(null);
   const { toast } = useToast();
 
-  // Check backend connection on component mount
-  useEffect(() => {
-    checkBackendConnection();
-  }, []);
-
-  // Fetch existing results if sessionId is in URL
-  useEffect(() => {
-    if (urlSessionId) {
-      fetchExistingResults(urlSessionId);
-    }
-  }, [urlSessionId]);
-
-  const checkBackendConnection = async () => {
+  const checkBackendConnection = useCallback(async () => {
     try {
       await healthCheck();
       setIsBackendConnected(true);
@@ -48,21 +36,17 @@ const Index = () => {
         variant: "destructive",
       });
     }
-  };
+  }, [setIsBackendConnected, toast]);
 
-  const fetchExistingResults = async (id: string) => {
+  const fetchExistingResults = useCallback(async (id: string) => {
     try {
       setCurrentStep('loading');
       const result = await getAnalysisResults(id);
       setAnalysis(result);
-      // Set responses from the backend result if available
-      if (result.responses) {
-        setResponses(result.responses);
-      }
       setSessionId(id);
       setCurrentStep('results');
     } catch (error) {
-      console.error('Failed to fetch existing results:', error);
+      console.error('Error fetching results:', error);
       toast({
         title: "Error Loading Results",
         description: "Unable to load your results. Please try again or retake the assessment.",
@@ -70,7 +54,19 @@ const Index = () => {
       });
       setCurrentStep('questionnaire');
     }
-  };
+  }, [setCurrentStep, toast]);
+
+  // Check backend connection on component mount
+  useEffect(() => {
+    checkBackendConnection();
+  }, [checkBackendConnection]);
+
+  // Fetch existing results if sessionId is in URL
+  useEffect(() => {
+    if (urlSessionId) {
+      fetchExistingResults(urlSessionId);
+    }
+  }, [urlSessionId, fetchExistingResults]);
 
   const handleQuestionnaireComplete = async (questionnaireResponses: QuestionResponse[]) => {
     if (!isBackendConnected) {

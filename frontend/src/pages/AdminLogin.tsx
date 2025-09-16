@@ -28,10 +28,10 @@ const AdminLogin = () => {
         description: "Welcome to the admin dashboard!",
       });
       navigate('/admin/dashboard');
-    } catch (error: any) {
+    } catch (error: unknown) {
       toast({
         title: "Login Failed",
-        description: error.message || "Invalid email or password",
+        description: (error as Error).message || "Invalid email or password",
         variant: "destructive",
       });
     } finally {

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import AdminNavbar from '@/components/AdminNavbar';
 import { Button } from '@/components/ui/button';
@@ -31,9 +31,9 @@ const AdminManagement = () => {
     }
 
     fetchAdmins();
-  }, [navigate]);
+  }, [navigate, fetchAdmins]);
 
-  const fetchAdmins = async () => {
+  const fetchAdmins = useCallback(async () => {
     try {
       const response = await listAdmins();
       setAdmins(response.admins);
@@ -46,7 +46,7 @@ const AdminManagement = () => {
     } finally {
       setLoading(false);
     }
-  };
+  }, [setAdmins, toast, setLoading]);
 
   const handleCreateAdmins = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -100,10 +100,10 @@ const AdminManagement = () => {
 
       // Refresh admin list
       fetchAdmins();
-    } catch (error: any) {
+    } catch (error: unknown) {
       toast({
         title: "Error",
-        description: error.message || "Failed to create admins",
+        description: (error as Error).message || "Failed to create admins",
         variant: "destructive",
       });
     } finally {

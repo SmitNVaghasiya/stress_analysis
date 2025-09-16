@@ -40,8 +40,8 @@ const transformQuestions = () => {
     "Beach or mountain?": ["Beach baby", "Mountain soul", "I love both equally", "Neither - give me a cityscape!", "Anywhere with wi-fi"],
   };
 
-  const demographicQuestions = Object.entries((questionsData as any).demographic_factors).map(([questionText, options], i: number) => {
-    let selectOptions: any = undefined;
+  const demographicQuestions = Object.entries((questionsData as unknown as { demographic_factors: Record<string, string[]> }).demographic_factors).map(([questionText, options], i: number) => {
+    let selectOptions: string[] | 'input' | undefined = undefined;
     if (Array.isArray(options)) {
       if (options.length === 0) {
         selectOptions = 'input'; // If empty array, make it an input field
@@ -59,8 +59,8 @@ const transformQuestions = () => {
     };
   });
 
-  const stressQuestions: any[] = [];
-  Object.entries((questionsData as any).stress_question_clusters).forEach(([clusterId, cluster]: [string, any]) => {
+  const stressQuestions: Array<{ id: string; question: string; isEntry: boolean; clusterName: string }> = [];
+  Object.entries((questionsData as unknown as { stress_question_clusters: Record<string, { cluster_name: string; questions: string[] }> }).stress_question_clusters).forEach(([clusterId, cluster]) => {
     // Add an entry question for the cluster
     stressQuestions.push({
       id: `CLUSTER_ENTRY_${clusterId}`,
@@ -85,7 +85,7 @@ const transformQuestions = () => {
     ...stressQuestions
   ];
 
-  const scaleOptions: { label: string; value: number }[] = Object.entries((questionsData as any).response_mapping).map(([label, value]) => ({ label, value: Number(value) }));
+  const scaleOptions: { label: string; value: number }[] = Object.entries((questionsData as unknown as { response_mapping: Record<string, string> }).response_mapping).map(([label, value]) => ({ label, value: Number(value) }));
 
   return { allQuestions, scaleOptions };
 };
@@ -129,7 +129,7 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
   const { allQuestions, scaleOptions } = transformQuestions();
 
   // Dynamically create a default values object for useForm
-  const defaultValues: Record<string, any> = {};
+  const defaultValues: Record<string, string | number | null> = {};
   allQuestions.forEach(q => {
     if (!q.isEntry && !q.isClusterEntry) {
       if (q.selectOptions === 'input') {
@@ -142,7 +142,7 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
     }
   });
 
-  const form = useForm<Record<string, any>>({
+  const form = useForm<Record<string, string | number | null>>({
     defaultValues: defaultValues,
     mode: "onChange" // Validate on change
   });
@@ -174,7 +174,7 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
     } else {
       console.log('No saved progress found');
     }
-  }, []); // Empty dependency array means this runs only once on mount
+  }, [setValue]); // Add setValue to dependencies
 
   // Save progress to localStorage whenever form values change
   useEffect(() => {
@@ -211,7 +211,7 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
   const actualQuestions = allQuestions.filter(q => !q.isEntry && !q.isClusterEntry);
   const totalQuestions = actualQuestions.length;
   const answeredQuestions = actualQuestions.filter(q => 
-    responses.hasOwnProperty(q.id) && 
+    Object.prototype.hasOwnProperty.call(responses, q.id) && 
     responses[q.id] !== '' && 
     responses[q.id] !== undefined &&
     responses[q.id] !== null
@@ -222,12 +222,12 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
     // This function is no longer needed as we're using Controller from react-hook-form
   };
 
-  const onSubmit = (data: Record<string, any>) => { // Renamed to onSubmit for handleSubmit
+  const onSubmit = (data: Record<string, string | number | null>) => { // Renamed to onSubmit for handleSubmit
     // Debug: Log the data being sent
     console.log('Form data being sent:', data);
     
     // Use the data from react-hook-form directly
-    const formattedResponses: QuestionResponse[] = actualQuestions.map((q: any) => ({
+    const formattedResponses: QuestionResponse[] = actualQuestions.map((q: { id: string; clusterName?: string; question: string }) => ({
       questionId: q.id,
       questionText: q.clusterName ? `[${q.clusterName}] ${q.question}` : q.question,
       answer: data[q.id] !== undefined ? data[q.id] : '' // Keep original data types
@@ -269,7 +269,7 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
     return 'bg-stress-high text-stress-high-foreground';
   };
 
-  const getQuestionStyle = (question: any) => {
+  const getQuestionStyle = (question: { id: string; isEntry: boolean }) => {
     if (question.isEntry) {
       // Differentiate between main entry and cluster entry styles if needed, or use a single style
       if (question.id === 'DEMOGRAPHICS_ENTRY' || question.id === 'STRESS_ENTRY') {
@@ -281,8 +281,8 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
     return 'mb-6';
   };
 
-  const allQuestionsAnswered = actualQuestions.every((q: any) => 
-  responses.hasOwnProperty(q.id) && 
+  const allQuestionsAnswered = actualQuestions.every((q: { id: string }) => 
+  Object.prototype.hasOwnProperty.call(responses, q.id) && 
   responses[q.id] !== '' && 
   responses[q.id] !== undefined &&
   responses[q.id] !== null
@@ -345,7 +345,7 @@ const StressQuestionnaire: React.FC<StressQuestionnaireProps> = ({ onComplete })
         {/* All Questions */}
         <Card className="stress-card p-6 mb-8">
           <div className="space-y-6">
-            {allQuestions.map((question: any) => {
+            {allQuestions.map((question: { id: string; isEntry: boolean; isClusterEntry?: boolean; clusterName?: string; question: string }) => {
               const questionNumber = !question.isEntry && !question.isClusterEntry ? 
                 actualQuestions.findIndex(q => q.id === question.id) + 1 : null;
 

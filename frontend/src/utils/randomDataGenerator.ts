@@ -29,7 +29,7 @@ export const generateRandomResponse = (question: Question): string | number => {
     } else {
       // Check if we have specific data for this question
       const questionKey = question.question as keyof typeof randomDemographicData;
-      if (randomDemographicData.hasOwnProperty(questionKey)) {
+      if (Object.prototype.hasOwnProperty.call(randomDemographicData, questionKey)) {
         const options = randomDemographicData[questionKey];
         if (Array.isArray(options) && options.length > 0) {
           const randomIndex = Math.floor(Math.random() * options.length);

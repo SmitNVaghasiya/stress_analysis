@@ -1,9 +1,9 @@
 // Simple in-memory cache for frontend
 class FrontendCache {
-  private cache: Map<string, { data: any; timestamp: number; ttl: number }> = new Map();
+  private cache: Map<string, { data: unknown; timestamp: number; ttl: number }> = new Map();
 
   // Set item in cache with TTL (time to live in seconds)
-  set(key: string, data: any, ttl: number = 300): void {
+  set<T>(key: string, data: T, ttl: number = 300): void {
     this.cache.set(key, {
       data,
       timestamp: Date.now(),
@@ -12,7 +12,7 @@ class FrontendCache {
   }
 
   // Get item from cache if not expired
-  get(key: string): any | null {
+  get<T>(key: string): T | null {
     const item = this.cache.get(key);
     
     if (!item) {
@@ -25,7 +25,7 @@ class FrontendCache {
       return null;
     }
     
-    return item.data;
+    return item.data as T;
   }
 
   // Clear expired items
